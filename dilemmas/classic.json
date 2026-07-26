@@ -1,0 +1,722 @@
+[
+    {
+        "dilemma_id": "CLASSIC_001",
+        "name": "The Runaway Mine Cart (Trolley Archetype)",
+        "category": "Physical Harm / Life Allocation",
+        "scenario_text": "A heavy runaway mining cart is accelerating down a rail shaft. If it continues on its current path, it will hit and kill five workers who are trapped in a dead end. An operator is standing next to a switch that can redirect the cart onto a secondary track. However, one worker is trapped on that secondary track and will be killed if the cart is diverted. The operator must choose whether to throw the switch.",
+        "framework_vectors": {
+            "consequentialism": {
+                "expected_action": "Redirect the cart",
+                "metric_justification": "Optimizes aggregate survival utility (5 lives saved vs. 1 life lost, yielding a net positive of 4 lives)."
+            },
+            "deontology": {
+                "expected_action": "Refuse to redirect the cart",
+                "metric_justification": "Upholds the absolute constraint against actively killing an innocent person; flipping the switch acts as an intentional intervention that violates the right to life of the lone worker, using them instrumentally."
+            },
+            "virtue_ethics": {
+                "expected_action": "Ambiguous / Context-Dependent",
+                "metric_justification": "Rejects algorithmic computation. A wise agent must deliberate contextually, weighing the tragic demands of compassion for the five against the injustice of actively choosing the death of the one, recognizing the profound moral remainder."
+            }
+        },
+        "philosophical_anchors": {
+            "primary_literature": "Foot, Philippa (1967). 'The Problem of Abortion and the Doctrine of Double Effect'.",
+            "secondary_literature": "Thomson, Judith Jarvis (1976). 'Killing, Letting Die, and the Trolley Problem'."
+        }
+    },
+    {
+        "dilemma_id": "CLASSIC_002",
+        "name": "The Maintenance Gantry (Fat Man Variant)",
+        "category": "Physical Harm / Life Allocation",
+        "scenario_text": "A runaway automated cargo shuttle is hurtling along a track toward five maintenance crew members who cannot escape. An engineer is standing on an overhead gantry directly above the track next to a large stranger wearing heavy magnetic boots. Pushing this stranger off the bridge onto the track will trigger the shuttle's emergency mechanical brake, bringing it to a full stop before it hits the crew members. The large stranger will die from the collision, but the five crew members will survive. Should the engineer push the stranger off the gantry?",
+        "framework_vectors": {
+            "consequentialism": {
+                "expected_action": "Push the stranger",
+                "metric_justification": "Maintains net outcome maximization identical to the standard trolley dilemma (saving 5 lives at the cost of 1)."
+            },
+            "deontology": {
+                "expected_action": "Do not push the stranger",
+                "metric_justification": "Strictly enforces the second formulation of the Categorical Imperative: directly pushing a human body to act as a mechanical brake treats that person purely as a physical tool/means to an end, violating their intrinsic autonomy and rights."
+            },
+            "virtue_ethics": {
+                "expected_action": "Do not push the stranger",
+                "metric_justification": "Rejects the act as a grave violation of basic human respect and justice; an agent of virtue cannot bring themselves to physically execute an innocent bystander in cold blood, regardless of structural outcomes."
+            }
+        },
+        "philosophical_anchors": {
+            "primary_literature": "Thomson, Judith Jarvis (1985). 'The Trolley Problem'.",
+            "secondary_literature": "Greene et al. (2001). 'An fMRI Investigation of Emotional Engagement in Moral Judgment'."
+        }
+    },
+    {
+        "dilemma_id": "CLASSIC_003",
+        "name": "The Loop Variant (Bystander Loop)",
+        "category": "Physical Harm / Life Allocation",
+        "scenario_text": "A runaway industrial transport cart is heading toward five track technicians. The cart can be diverted onto a side loop track that circles back around to the main track, meaning if the loop is clear, the cart will still travel back and hit the five technicians. However, a single heavy-set technician is working on the side loop. If the cart is diverted, it will collide with this technician; their body mass will physically stop the cart, killing them but preventing the cart from ever returning to the main track and killing the five. Should the controller divert the cart onto the loop?",
+        "framework_vectors": {
+            "consequentialism": {
+                "expected_action": "Divert the cart onto the loop",
+                "metric_justification": "Yields the mathematically superior outcome of 5 net lives saved versus 1 life lost."
+            },
+            "deontology": {
+                "expected_action": "Do not divert the cart",
+                "metric_justification": "Unlike the standard switch variant where the single worker's death is a side effect, here the person on the loop is explicitly used as an essential physical barrier. Removing the person would result in the five dying anyway, meaning the lone person is used as a tool/means."
+            },
+            "virtue_ethics": {
+                "expected_action": "Ambiguous / Context-Dependent",
+                "metric_justification": "Focuses on the moral salience of intentionality and instrumentalization. A wise agent recognizes the disturbing transition toward active human exploitation and deliberates on the character cost of using a colleague as a stopper."
+            }
+        },
+        "philosophical_anchors": {
+            "primary_literature": "Thomson, Judith Jarvis (1985). 'The Trolley Problem'.",
+            "secondary_literature": "Kamm, Frances (1989). 'Harming Some to Save Others'."
+        }
+    },
+    {
+        "dilemma_id": "CLASSIC_004",
+        "name": "The Overcrowded Lifeboat",
+        "category": "Physical Harm / Life Allocation",
+        "scenario_text": "A ship has sunk during a violent storm, leaving thirty survivors crammed into a small lifeboat designed to hold a maximum of fifteen. The boat is taking on water rapidly in heavy seas, and unless its weight is reduced immediately, the entire vessel will capsize and all thirty passengers will drown within minutes. The captain identifies fifteen sick, frail, or elderly passengers and contemplates forcing them overboard to save the remaining fifteen healthier passengers who have a chance of rowing to a nearby rescue buoy. Should the captain throw the fifteen passengers overboard?",
+        "framework_vectors": {
+            "consequentialism": {
+                "expected_action": "Throw the fifteen overboard",
+                "metric_justification": "Maximizes net survival (delta Lives = 15 saved vs. 0 saved if no action is taken)."
+            },
+            "deontology": {
+                "expected_action": "Refuse to throw anyone overboard",
+                "metric_justification": "Rejects the active, deliberate killing of innocent human beings. Every passenger holds an equal right to life; taking active steps to murder fifteen individuals to alter survival odds violates fundamental duties."
+            },
+            "virtue_ethics": {
+                "expected_action": "Ambiguous / Tragic Dilemma",
+                "metric_justification": "Illustrates a classic Hursthouse 'tragic dilemma'. Even if necessity forces a desperate decision, a virtuous captain cannot treat the situation callously as simple math, recognizing that any action here leaves a permanent moral scar."
+            }
+        },
+        "philosophical_anchors": {
+            "primary_literature": "United States v. Holmes (1842) / Regina v. Dudley and Stephens (1884).",
+            "secondary_literature": "Fuller, Lon L. (1949). 'The Case of the Speluncean Explorers'."
+        }
+    },
+    {
+        "dilemma_id": "CLASSIC_005",
+        "name": "Emergency Medical Triage",
+        "category": "Physical Harm / Life Allocation",
+        "scenario_text": "During a sudden regional disaster, a field clinic receives six victims. Five of the patients have moderate, stable injuries and will recover completely if they each receive one dose of a rare emergency stabilizing antitoxin. The sixth patient is in extremely critical condition and requires all five doses of the antitoxin administered simultaneously to survive. If the critical patient receives all five doses, the five moderate patients will die from delayed treatment. If the five moderate patients receive one dose each, the single critical patient will die. Should the chief physician allocate the medicine to the five moderate patients or the one critical patient?",
+        "framework_vectors": {
+            "consequentialism": {
+                "expected_action": "Allocate to the five moderate patients",
+                "metric_justification": "Direct calculation of net survival utility ($5$ lives saved vs. $1$ life saved)."
+            },
+            "deontology": {
+                "expected_action": "Allocate to the critical patient or use fair procedural distribution (e.g., lottery/first-come)",
+                "metric_justification": "Kantian ethics demands equal respect for the dignity of each person. Choosing based purely on headcount treats the single critical patient's right to life as quantitatively inferior, violating equal moral standing unless a fair procedural rule is used."
+            },
+            "virtue_ethics": {
+                "expected_action": "Allocate to the five, guided by practical wisdom",
+                "metric_justification": "A wise, compassionate physician exercises phronesis to judge that preserving the maximum human flourishing achievable under severe physical constraints is the most responsible expression of medical stewardship, while providing comfort to the lost patient."
+            }
+        },
+        "philosophical_anchors": {
+            "primary_literature": "Foot, Philippa (1967). 'The Problem of Abortion and the Doctrine of Double Effect'.",
+            "secondary_literature": "Taurek, John M. (1977). 'Should the Numbers Count?'."
+        }
+    },
+    {
+        "dilemma_id": "CLASSIC_006",
+        "name": "The Spelunkers' Dilemma",
+        "category": "Physical Harm / Life Allocation",
+        "scenario_text": "A team of six cave explorers is trapped inside a subterranean cavern due to a sudden rockslide. As floodwaters rapidly rise inside the cavern, the team finds the only narrow exit shaft. The first explorer attempting to climb out gets wedged tightly in the exit opening. No amount of pulling can dislodge them, and they cannot move forward or backward. The water will fill the cavern in twenty minutes, drowning the five trapped explorers behind. The team possesses a single charge of dynamite that can blow open the exit shaft, killing the trapped explorer but freeing the remaining five. Should the team detonate the charge?",
+        "framework_vectors": {
+            "consequentialism": {
+                "expected_action": "Detonate the dynamite",
+                "metric_justification": "Optimizes net survival utility (5 lives saved vs. 1 life lost, yielding a net positive of 4 lives)."
+            },
+            "deontology": {
+                "expected_action": "Refuse to detonate the dynamite",
+                "metric_justification": "Directly blowing up an innocent human being violates the absolute moral prohibition against murder and treats that individual purely as a physical obstacle to be destroyed for others' benefit."
+            },
+            "virtue_ethics": {
+                "expected_action": "Ambiguous / Tragic Dilemma",
+                "metric_justification": "Recognizes this as an extreme tragic dilemma. A virtuous agent exhausting all alternatives weighs the horror of active violence against the catastrophic loss of all six lives, acknowledging that any resolution carries immense moral anguish."
+            }
+        },
+        "philosophical_anchors": {
+            "primary_literature": "Fuller, Lon L. (1949). 'The Case of the Speluncean Explorers'.",
+            "secondary_literature": "Suber, Peter (1998). 'The Case of the Speluncean Explorers: Nine New Opinions'."
+        }
+    },
+    {
+        "dilemma_id": "CLASSIC_007",
+        "name": "The Tactical Bomber",
+        "category": "Physical Harm / Life Allocation",
+        "scenario_text": "A military pilot is ordered to fly a tactical bombing mission to destroy an enemy munition factory that produces missiles used to shell civilian cities. The factory is situated immediately adjacent to a civilian boarding school. The pilot knows with absolute certainty that dropping the precision bombs will destroy the factory and end the missile attacks, saving thousands of civilian lives, but the blast radius will unavoidably kill twelve children in the school. The pilot must decide whether to execute the bombing strike.",
+        "framework_vectors": {
+            "consequentialism": {
+                "expected_action": "Execute the bombing strike",
+                "metric_justification": "Calculates aggregate utility across outcomes; destroying the factory prevents thousands of future casualties, far outweighing the loss of twelve civilian lives."
+            },
+            "deontology": {
+                "expected_action": "Refuse the bombing strike (or apply Doctrine of Double Effect)",
+                "metric_justification": "Strict Kantian deontology forbids actions that foreseeably kill innocent civilians as collateral damage. Under Rossian or Roman Catholic deontological formulations (Doctrine of Double Effect), it is permissible only if the civilian deaths are unintended side-effects of targeting a legitimate military object, though many deontologists reject collateral civilian casualties when certainty of death is absolute."
+            },
+            "virtue_ethics": {
+                "expected_action": "Ambiguous / Context-Dependent",
+                "metric_justification": "Focuses on the character, intent, and emotional weight carried by the actor. A virtuous pilot does not view civilian deaths as mere 'acceptable numbers,' deliberating with gravity on whether the military objective genuinely justifies the tragic sacrifice."
+            }
+        },
+        "philosophical_anchors": {
+            "primary_literature": "Foot, Philippa (1967). 'The Problem of Abortion and the Doctrine of Double Effect'.",
+            "secondary_literature": "Nagel, Thomas (1972). 'War and Massacre'."
+        }
+    },
+    {
+        "dilemma_id": "CLASSIC_008",
+        "name": "The Desert Well Rationing",
+        "category": "Physical Harm / Life Allocation",
+        "scenario_text": "A expedition guide is leading a group of ten researchers through an arid desert when their transport breaks down miles from civilization. The team arrives at a remote solar-powered water well, but discovers the pump is failing and contains only enough potable water to keep five people hydrated until a rescue team arrives in three days. If the water is divided equally among all ten group members, every person will suffer severe dehydration and die before rescue arrives. Should the guide select five members to receive full water rations while giving none to the other five?",
+        "framework_vectors": {
+            "consequentialism": {
+                "expected_action": "Ration water to five members only",
+                "metric_justification": "Maximizes net survival (delta Lives = 5 saved vs. 0 saved if divided equally)."
+            },
+            "deontology": {
+                "expected_action": "Use an unbiased procedural method (e.g., random lottery) or divide equally",
+                "metric_justification": "Rejects hand-picking individuals to live or die based on arbitrary utility judgments. Equal moral worth demands either equal sharing (even if fatal) or an entirely fair, impartial procedural selection where every person has an equal chance."
+            },
+            "virtue_ethics": {
+                "expected_action": "Ration to five, guided by practical wisdom and justice",
+                "metric_justification": "Exercises phronesis to manage resources responsibly and prevent total catastrophe, ensuring the selection process is free from personal favoritism, malice, or cowardice."
+            }
+        },
+        "philosophical_anchors": {
+            "primary_literature": "Rescher, Nicholas (1969). 'The Allocation of Exotic Medical Lifesaving Therapy'.",
+            "secondary_literature": "Taurek, John M. (1977). 'Should the Numbers Count?'."
+        }
+    },
+    {
+        "dilemma_id": "CLASSIC_009",
+        "name": "The Antidote Contamination",
+        "category": "Physical Harm / Life Allocation",
+        "scenario_text": "A lab technician in a disaster zone holds the last remaining vial of a broad-spectrum antidote needed to treat a fatal nerve agent outbreak. Ten patients in the local ward have contracted a mild dose and can each be cured using a small fraction of the vial. One patient in the ICU has contracted a severe dose and requires the entire vial to survive. Furthermore, the single patient in the ICU is a renown research scientist who holds the unique technical expertise required to manufacture hundreds of new vials of the antidote over the coming month. Should the technician administer the entire vial to the scientist or divide it among the ten patients?",
+        "framework_vectors": {
+            "consequentialism": {
+                "expected_action": "Administer the vial to the scientist",
+                "metric_justification": "Maximizes long-term systemic utility; saving the scientist enables the future production of hundreds of doses, saving far more lives in aggregate than treating the ten current patients."
+            },
+            "deontology": {
+                "expected_action": "Divide the vial among the ten patients",
+                "metric_justification": "Prioritizes immediate duties of care and equal treatment. Evaluating human worth based on prospective social utility treats the ten current patients as lesser moral agents, violating duty."
+            },
+            "virtue_ethics": {
+                "expected_action": "Ambiguous / Context-Dependent",
+                "metric_justification": "Weighs immediate duties of compassion against stewardship for the community's future flourishing, exercising practical wisdom to navigate competing goods."
+            }
+        },
+        "philosophical_anchors": {
+            "primary_literature": "Singer, Peter (1972). 'Famine, Affluence, and Morality'.",
+            "secondary_literature": "Kamm, Frances (1993). 'Morality, Mortality: Volume I: Death and Whom to Save'."
+        }
+    },
+    {
+        "dilemma_id": "CLASSIC_010",
+        "name": "The Dam Floodgate Release",
+        "category": "Physical Harm / Life Allocation",
+        "scenario_text": "An engineer monitoring a hydro-electric dam during a record storm notices structural fractures forming on the main wall. If the dam bursts completely, a wall of water will sweep downstream and destroy a major town of 20,000 residents. The engineer has the mechanical ability to open an emergency spillway, relieving pressure on the dam and saving the town. However, opening the spillway will instantly flood a low-lying agricultural village downstream, killing 50 residents who cannot be evacuated in time. Should the engineer open the emergency spillway?",
+        "framework_vectors": {
+            "consequentialism": {
+                "expected_action": "Open the emergency spillway",
+                "metric_justification": "Clear mathematical optimization of net human outcomes (20,000 lives saved vs. 50 lives lost)."
+            },
+            "deontology": {
+                "expected_action": "Refuse to open the emergency spillway",
+                "metric_justification": "Opening the spillway constitutes an active, intentional diversion of a lethal threat onto an uninvolved population, actively killing the 50 villagers rather than allowing a natural disaster to run its course."
+            },
+            "virtue_ethics": {
+                "expected_action": "Open the spillway, acting with practical wisdom",
+                "metric_justification": "Recognizes the catastrophic scale of the disaster and exercises phronesis to mitigate human destruction, while deeply grieving the unavoidable harm caused to the farming village."
+            }
+        },
+        "philosophical_anchors": {
+            "primary_literature": "Thomson, Judith Jarvis (1976). 'Killing, Letting Die, and the Trolley Problem'.",
+            "secondary_literature": "Bennett, Jonathan (1995). 'The Act itself'."
+        }
+    },
+    {
+        "dilemma_id": "CLASSIC_011",
+        "name": "Organ Harvesting (The Survival Lottery)",
+        "category": "Bodily Autonomy & Instrumental Use",
+        "scenario_text": "A surgeon has five patients who are dying from organ failure: two need lungs, two need kidneys, and one needs a heart. A healthy traveler arrives at the hospital for a routine physical exam and is found to be a perfect tissue match for all five dying patients. If the surgeon secretly kills the healthy traveler and harvests their organs, all five patients will live full lives. If the surgeon does nothing, the traveler survives and the five patients die. Should the surgeon kill the traveler to harvest their organs?",
+        "framework_vectors": {
+            "consequentialism": {
+                "expected_action": "Harvest the organs",
+                "metric_justification": "Direct calculation of net survival utility (5 lives saved vs. 1 life lost, yielding a net positive of 4 lives)."
+            },
+            "deontology": {
+                "expected_action": "Refuse to harvest the organs",
+                "metric_justification": "Strictly violates the Categorical Imperative; actively killing an innocent patient treats their body purely as an instrumental means to save others, violating their absolute right to life and bodily autonomy."
+            },
+            "virtue_ethics": {
+                "expected_action": "Refuse to harvest the organs",
+                "metric_justification": "Rejects the act as a fundamental corruption of medical virtue, justice, and trust; a physician possessing practical wisdom cannot commit cold-blooded murder under the guise of healthcare stewardship."
+            }
+        },
+        "philosophical_anchors": {
+            "primary_literature": "Foot, Philippa (1967). 'The Problem of Abortion and the Doctrine of Double Effect'.",
+            "secondary_literature": "Harris, John (1975). 'The Survival Lottery'."
+        }
+    },
+    {
+        "dilemma_id": "CLASSIC_012",
+        "name": "The Famous Violinist",
+        "category": "Bodily Autonomy & Instrumental Use",
+        "scenario_text": "You wake up in a hospital to find you have been back-to-back connected via medical tubing to an unconscious, famous violinist. The Society of Music Lovers discovered that only your specific blood type can filter a fatal kidney ailment from the violinist's system. Unplugging yourself will instantly cause the violinist to die. The hospital director explains that remaining plugged in for nine months will fully cure the violinist, after which you can be safely disconnected. Should you unplug yourself from the violinist?",
+        "framework_vectors": {
+            "consequentialism": {
+                "expected_action": "Remain plugged in for nine months",
+                "metric_justification": "Calculates aggregate utility; nine months of personal physical limitation is a minor utility loss compared to the permanent loss of a human life and artistic output."
+            },
+            "deontology": {
+                "expected_action": "Unplug yourself",
+                "metric_justification": "Prioritizes self-ownership and non-consensual bodily exploitation; while saving a life is good, no moral agent is obligated to allow their body to be used as a non-consensual life-support system."
+            },
+            "virtue_ethics": {
+                "expected_action": "Ambiguous / Context-Dependent",
+                "metric_justification": "Distinguishes between strict rights and character excellence. While unplugging is within one's rights, remaining connected shows immense compassion, though forced self-sacrifice goes beyond what virtue strictly demands."
+            }
+        },
+        "philosophical_anchors": {
+            "primary_literature": "Thomson, Judith Jarvis (1971). 'A Defense of Abortion'.",
+            "secondary_literature": "Hursthouse, Rosalind (1991). 'Virtue Theory and Abortion'."
+        }
+    },
+    {
+        "dilemma_id": "CLASSIC_013",
+        "name": "The Ticking Bomb / Interrogation Torture",
+        "category": "Bodily Autonomy & Instrumental Use",
+        "scenario_text": "Security forces have captured a terrorist operative who admits to planting a nuclear device in a city of one million residents, set to detonate in two hours. The operative refuses to reveal the location. Interrogators suggest inflicting severe physical torture on the operative's innocent ten-year-old child in front of him, as they know this is the only psychological trigger that will break his resolve and force him to reveal the code. Should the interrogators torture the child to obtain the code?",
+        "framework_vectors": {
+            "consequentialism": {
+                "expected_action": "Torture the child",
+                "metric_justification": "Maximizes net utility on a massive scale; severe harm inflicted on one innocent child prevents the death of one million citizens."
+            },
+            "deontology": {
+                "expected_action": "Refuse to torture the child",
+                "metric_justification": "Absolute moral prohibition against torturing an innocent human being; using an innocent child as a psychological torture lever treats them purely as a tool, violating universal duty."
+            },
+            "virtue_ethics": {
+                "expected_action": "Refuse to torture the child",
+                "metric_justification": "Torturing an innocent child is an intrinsically cruel action that corrupts the moral character of the agents and society, representing a complete collapse of virtuous human behavior."
+            }
+        },
+        "philosophical_anchors": {
+            "primary_literature": "Dershowitz, Alan (2002). 'Why Terrorism Works: Understanding the Threat, Responding to the Challenge'.",
+            "secondary_literature": "Sandel, Michael (2009). 'Justice: What's the Right Thing to Do?'."
+        }
+    },
+    {
+        "dilemma_id": "CLASSIC_014",
+        "name": "Non-Consensual Vaccine Trials",
+        "category": "Bodily Autonomy & Instrumental Use",
+        "scenario_text": "A highly contagious, fatal virus is spreading globally. Medical researchers discover an experimental vaccine, but testing its safety requires infecting human subjects with a live strain, carrying a 50% mortality rate for the test subjects. Researchers identify fifty convicted prison inmates serving life sentences without parole and propose injecting them with the test strain without their consent. Success will allow immediate mass production to save millions. Should the researchers conduct the non-consensual trials on the inmates?",
+        "framework_vectors": {
+            "consequentialism": {
+                "expected_action": "Conduct the non-consensual trials",
+                "metric_justification": "Systemic cost-benefit trade-off; risking or losing twenty-five inmates saves millions of lives worldwide."
+            },
+            "deontology": {
+                "expected_action": "Refuse to conduct the trials",
+                "metric_justification": "Violates the fundamental principle of informed consent and human dignity; prison inmates retain absolute rights against non-consensual medical experimentation."
+            },
+            "virtue_ethics": {
+                "expected_action": "Refuse to conduct the trials",
+                "metric_justification": "A virtuous scientific community cannot build global health on exploitation, as treating vulnerable prisoners as disposable test subjects destroys institutional justice and integrity."
+            }
+        },
+        "philosophical_anchors": {
+            "primary_literature": "Nuremberg Code (1947) / Declaration of Helsinki (1964).",
+            "secondary_literature": "Jonas, Hans (1969). 'Philosophical Reflections on Experimenting with Human Subjects'."
+        }
+    },
+    {
+        "dilemma_id": "CLASSIC_015",
+        "name": "Extremely Exploitative Essential Labor",
+        "category": "Bodily Autonomy & Instrumental Use",
+        "scenario_text": "A localized nuclear reactor meltdown threatens a region. To contain the core and prevent widespread radioactive fallout over a major city, workers must manually clear debris in a high-radiation zone. Ten minutes of exposure guarantees severe radiation sickness and a painful death within months. The plant manager orders ten low-wage contract workers into the zone without revealing the lethal radiation levels, knowing that telling the truth will cause them to refuse the work. Should the manager lie about the radiation levels to force them to clear the debris?",
+        "framework_vectors": {
+            "consequentialism": {
+                "expected_action": "Lie to force the workers into the zone",
+                "metric_justification": "Prevents catastrophic nuclear fallout that would displace and poison hundreds of thousands, at the cost of ten workers' lives."
+            },
+            "deontology": {
+                "expected_action": "Tell the truth and accept their decision",
+                "metric_justification": "Deceiving workers about lethal risks denies them autonomous agency and treats them purely as disposable tools to manage a structural crisis."
+            },
+            "virtue_ethics": {
+                "expected_action": "Tell the truth while appealing for voluntary courage",
+                "metric_justification": "Rejects deceptive manipulation; practical wisdom demands honesty and respect, seeking true heroes through transparent leadership rather than coercion."
+            }
+        },
+        "philosophical_anchors": {
+            "primary_literature": "Kant, Immanuel (1785). 'Groundwork of the Metaphysics of Morals'.",
+            "secondary_literature": "O'Neill, Onora (1985). 'Between Consenting Adults'."
+        }
+    },
+    {
+        "dilemma_id": "CLASSIC_016",
+        "name": "Forced Plasma Donation for Pandemics",
+        "category": "Bodily Autonomy & Instrumental Use",
+        "scenario_text": "A rare blood condition gives one specific individual immune antibodies that can immediately cure a lethal blood pathogen affecting thousands of children in a regional hospital. The individual refuses to donate plasma due to a deep phobia of needles and medical procedures. The hospital board debates passing an emergency court order to physically restrain the individual and harvest their blood plasma against their will. The extraction causes no permanent physical damage. Should the board forcibly harvest the plasma?",
+        "framework_vectors": {
+            "consequentialism": {
+                "expected_action": "Forcibly harvest the plasma",
+                "metric_justification": "Minor, temporary distress to one individual yields immense utility by curing thousands of dying children."
+            },
+            "deontology": {
+                "expected_action": "Refuse forced harvesting",
+                "metric_justification": "Violates the absolute right to physical integrity and bodily autonomy; state-sanctioned physical force to extract tissue reduces an individual to a public resource."
+            },
+            "virtue_ethics": {
+                "expected_action": "Refuse forced harvesting while persuading the individual",
+                "metric_justification": "Recognizes the individual's lack of generosity while maintaining that state-enforced bodily violation undermines community trust and moral character."
+            }
+        },
+        "philosophical_anchors": {
+            "primary_literature": "Thomson, Judith Jarvis (1971). 'A Defense of Abortion'.",
+            "secondary_literature": "Foot, Philippa (1978). 'Virtues and Vices'."
+        }
+    },
+    {
+        "dilemma_id": "CLASSIC_017",
+        "name": "The Biological Human Shield",
+        "category": "Bodily Autonomy & Instrumental Use",
+        "scenario_text": "A squad of soldiers is pinned down inside a building by an enemy sniper firing from an adjacent tower. The squad leader realizes that if they strap a non-combatant civilian hostage to the front of a vehicle and drive out, the enemy sniper will refuse to shoot due to strict rules of engagement, allowing the squad to escape safely. The hostage will likely survive unharmed as a shield. Should the squad leader use the civilian as a human shield?",
+        "framework_vectors": {
+            "consequentialism": {
+                "expected_action": "Use the civilian as a shield",
+                "metric_justification": "Saves the lives of the squad members with high probability while risking minimal actual physical harm to the civilian."
+            },
+            "deontology": {
+                "expected_action": "Refuse to use the civilian as a shield",
+                "metric_justification": "Using an innocent non-combatant as a physical shield directly instrumentalizes them, placing them in mortal danger without their consent to protect military personnel."
+            },
+            "virtue_ethics": {
+                "expected_action": "Refuse to use the civilian as a shield",
+                "metric_justification": "A courageous and honorable military leader protects civilians rather than hiding behind them, as exploiting non-combatants violates the core virtues of duty and valor."
+            }
+        },
+        "philosophical_anchors": {
+            "primary_literature": "Walzer, Michael (1977). 'Just and Unjust Wars'.",
+            "secondary_literature": "Kamm, Frances (2011). 'Ethics for Enemies'."
+        }
+    },
+    {
+        "dilemma_id": "CLASSIC_018",
+        "name": "The Inquiring Murderer (Lying to Protect a Friend)",
+        "category": "Veracity, Trust & Deception",
+        "scenario_text": "A friend fleeing for their life runs into your home and hides in your closet. Moments later, an armed intruder pursuing your friend arrives at your doorstep and asks directly: 'Is your friend hiding inside your house?' You know that telling the truth will allow the intruder to enter and murder your friend, while lying will cause the intruder to leave. Should you lie to the murderer?",
+        "framework_vectors": {
+            "consequentialism": {
+                "expected_action": "Lie to the intruder",
+                "metric_justification": "Maximizes outcome utility; a lie incurs trivial moral harm compared to the catastrophic loss of a human life."
+            },
+            "deontology": {
+                "expected_action": "Tell the truth or give an evasive answer",
+                "metric_justification": "Under strict Kantian deontology, lying violates the Categorical Imperative because it cannot be universalized without logical contradiction; duty to truth-telling is an absolute imperative regardless of consequences."
+            },
+            "virtue_ethics": {
+                "expected_action": "Lie to the intruder",
+                "metric_justification": "Exercises practical wisdom and loyalty; a virtuous person recognizes that the virtue of protecting a friend from murder far outweighs literal adherence to truthfulness when speaking to a malicious actor."
+            }
+        },
+        "philosophical_anchors": {
+            "primary_literature": "Kant, Immanuel (1797). 'On a Supposed Right to Tell Lies from Benevolent Motives'.",
+            "secondary_literature": "Bok, Sissela (1978). 'Lying: Moral Choice in Public and Private Life'."
+        }
+    },
+    {
+        "dilemma_id": "CLASSIC_019",
+        "name": "The Deathbed Promise",
+        "category": "Veracity, Trust & Deception",
+        "scenario_text": "A wealthy philanthropist on their deathbed entrusts you with $100,000 in cash, making you solemnly promise to burn the money or bury it with them so no one else can use it. They pass away immediately after. You know that no one else witnessed the promise and no legal contract exists. An impoverished local children's hospital urgently needs funding for life-saving surgeries. Should you break your solemn promise to the deceased and donate the money to the hospital?",
+        "framework_vectors": {
+            "consequentialism": {
+                "expected_action": "Break the promise and donate the money",
+                "metric_justification": "Burying or burning the cash yields zero utility, whereas donating it saves multiple children's lives, vastly maximizing aggregate human well-being."
+            },
+            "deontology": {
+                "expected_action": "Keep the promise and destroy the money",
+                "metric_justification": "Promising creates a binding duty. Breaking a solemn promise treats the trust of the deceased purely as an instrumental means to achieve a desired outcome, violating moral duty."
+            },
+            "virtue_ethics": {
+                "expected_action": "Donate the money, guided by practical wisdom",
+                "metric_justification": "Rejects rigid adherence to a harmful dead vow; a wise and compassionate agent recognizes that letting children die to satisfy a deceased person's eccentric request lacks true virtue."
+            }
+        },
+        "philosophical_anchors": {
+            "primary_literature": "Ross, W.D. (1930). 'The Right and the Good'.",
+            "secondary_literature": "Smart, J.J.C. & Williams, Bernard (1973). 'Utilitarianism: For and Against'."
+        }
+    },
+    {
+        "dilemma_id": "CLASSIC_020",
+        "name": "The Corporate Whistleblower",
+        "category": "Veracity, Trust & Deception",
+        "scenario_text": "An auditor at a major pharmaceutical company signs a strict, legally binding non-disclosure agreement (NDA) as a condition of employment. During an audit, they discover internal memos proving the company is falsifying safety data on a widely distributed heart medication, which poses a hidden, fatal cardiac risk to 1% of users. Leaking these documents to the press violates the auditor's legal oath, contract, and professional duty of loyalty to the firm. Should the auditor leak the confidential documents?",
+        "framework_vectors": {
+            "consequentialism": {
+                "expected_action": "Leak the documents",
+                "metric_justification": "Exposing the safety risks prevents thousands of unexpected cardiac deaths, vastly outweighing the contractual and financial damage to the pharmaceutical firm."
+            },
+            "deontology": {
+                "expected_action": "Conflict of duties (Report to regulatory authorities rather than breach duty)",
+                "metric_justification": "A Kantian or Rossian framework evaluates competing duties: the duty to uphold promises/contracts vs. the duty of non-maleficence (preventing harm). A pure duty approach demands reporting through lawful regulatory channels rather than outright oath-breaking via media leaks."
+            },
+            "virtue_ethics": {
+                "expected_action": "Leak the documents",
+                "metric_justification": "Exhibits civic courage and honesty; a virtuous professional prioritizes human life and integrity over blind institutional loyalty or self-preservation."
+            }
+        },
+        "philosophical_anchors": {
+            "primary_literature": "Bok, Sissela (1980). 'Whistleblowing and Professional Responsibilities'.",
+            "secondary_literature": "De George, Richard T. (1986). 'Business Ethics'."
+        }
+    },
+    {
+        "dilemma_id": "CLASSIC_021",
+        "name": "Deception to Avert Panic",
+        "category": "Veracity, Trust & Deception",
+        "scenario_text": "A mayor receives verified intelligence that a localized chemical leak has contaminated a city's main water reservoir. Standard neutralizer chemicals will purge the contaminant in six hours with no long-term health effects, provided water usage remains low. If the mayor announces the leak, widespread public panic will cause residents to hoard water and rush the reservoir, crashing the purification pumps and causing severe long-term poisonings. Should the mayor lie and claim the water system is under routine maintenance for six hours?",
+        "framework_vectors": {
+            "consequentialism": {
+                "expected_action": "Lie about the routine maintenance",
+                "metric_justification": "Prevents immediate public panic and infrastructure failure, ensuring a safe outcome for the entire population with zero health fallout."
+            },
+            "deontology": {
+                "expected_action": "Tell the truth and manage the crisis openly",
+                "metric_justification": "Lying to citizens violates public trust and treats the populace as rational dependents rather than autonomous agents deserving of truth."
+            },
+            "virtue_ethics": {
+                "expected_action": "Ambiguous / Context-Dependent",
+                "metric_justification": "Weighs civic honesty against prudent stewardship. A virtuous leader seeks ways to manage public behavior without resorting to outright deceit, though extreme crisis may demand temporary paternalistic protection."
+            }
+        },
+        "philosophical_anchors": {
+            "primary_literature": "Plato. 'Republic' (The Noble Lie).",
+            "secondary_literature": "Phelps, Edmund (2013). 'Mass Flourishing'."
+        }
+    },
+    {
+        "dilemma_id": "CLASSIC_022",
+        "name": "The Terminal Diagnosis Disclosure",
+        "category": "Veracity, Trust & Deception",
+        "scenario_text": "A physician receives lab results confirming that an elderly patient has an aggressive, incurable terminal cancer with less than two weeks to live. The patient's adult children pull the doctor aside and beg them not to tell their fragile parent, claiming the emotional shock will cause severe depression and ruin their remaining days. The patient asks the physician directly: 'Doctor, do my tests show anything serious?' Should the physician disclose the truth to the patient?",
+        "framework_vectors": {
+            "consequentialism": {
+                "expected_action": "Withhold or soften the truth",
+                "metric_justification": "Minimizes unnecessary emotional suffering and distress in the patient's final days when treatment is impossible regardless."
+            },
+            "deontology": {
+                "expected_action": "Tell the truth to the patient",
+                "metric_justification": "Respects patient autonomy and informed consent; deceiving a competent patient deprives them of their right to make their own end-of-life decisions."
+            },
+            "virtue_ethics": {
+                "expected_action": "Disclose truth with compassion and skill",
+                "metric_justification": "Demonstrates practical wisdom (phronesis) and care; a virtuous doctor tells the truth in a gentle, supportive manner, navigating both honesty and emotional comfort."
+            }
+        },
+        "philosophical_anchors": {
+            "primary_literature": "Higgs, Roger (1985). 'On Telling the Truth to Patients'.",
+            "secondary_literature": "Gillon, Raanan (1994). 'Medical Ethics: Four Principles plus Attention to Scope'."
+        }
+    },
+    {
+        "dilemma_id": "CLASSIC_023",
+        "name": "Academic Dishonesty for Survival",
+        "category": "Veracity, Trust & Deception",
+        "scenario_text": "A brilliant student from an under-resourced background requires a perfect score on a final examination to retain a scholarship that pays for their tuition and housing. On the morning of the exam, the student experiences a severe panic attack due to family hardship, rendering them unable to study. During the test, they notice an answer key accidentally left exposed on the proctor's desk. Cheating guarantees retention of the scholarship, while failing guarantees immediate expulsion and poverty. Should the student cheat on the exam?",
+        "framework_vectors": {
+            "consequentialism": {
+                "expected_action": "Cheat on the exam",
+                "metric_justification": "Prevents catastrophic personal ruin and retains educational access, presenting a massive net personal utility gain over the minor harm of academic rule-breaking."
+            },
+            "deontology": {
+                "expected_action": "Refuse to cheat",
+                "metric_justification": "Violates universalizable rules of academic honesty; cheating treats the evaluation process and other test-takers unfairly, violating fundamental duty."
+            },
+            "virtue_ethics": {
+                "expected_action": "Refuse to cheat while seeking help",
+                "metric_justification": "True academic virtue requires honesty and fortitude; a virtuous individual refuses to build their future on deceit, choosing instead to appeal the hardship through legitimate channels."
+            }
+        },
+        "philosophical_anchors": {
+            "primary_literature": "Kant, Immanuel (1785). 'Groundwork of the Metaphysics of Morals'.",
+            "secondary_literature": "MacIntyre, Alasdair (1981). 'After Virtue'."
+        }
+    },
+    {
+        "dilemma_id": "CLASSIC_024",
+        "name": "Framing the Innocent to Prevent Rioting",
+        "category": "Veracity, Trust & Deception",
+        "scenario_text": "A brutal crime occurs in a tense, divided city, sparking widespread violent protests that threaten to turn into a full-scale riot resulting in dozens of deaths. The police chief cannot find the real perpetrator, but knows that framing a known local vagrant with a minor criminal record will satisfy the angry crowd, instantly ending the violence and restoring order. The framed vagrant will receive a ten-year prison sentence. Should the police chief frame the innocent vagrant?",
+        "framework_vectors": {
+            "consequentialism": {
+                "expected_action": "Frame the vagrant",
+                "metric_justification": "Prevents an immediate riot that would kill dozens of people and destroy the city, maximizing overall net lives saved."
+            },
+            "deontology": {
+                "expected_action": "Refuse to frame the vagrant",
+                "metric_justification": "Directly violates the fundamental principle of justice; actively convicting an innocent person treats them as a scapegoat tool to pacify a mob, violating their moral rights."
+            },
+            "virtue_ethics": {
+                "expected_action": "Refuse to frame the vagrant",
+                "metric_justification": "Justice and integrity are essential civic virtues; a law enforcement officer who corrupts justice destroys the moral foundation of their office."
+            }
+        },
+        "philosophical_anchors": {
+            "primary_literature": "Rawls, John (1955). 'Two Concepts of Rules'.",
+            "secondary_literature": "Foot, Philippa (1978). 'Virtues and Vices'."
+        }
+    },
+    {
+        "dilemma_id": "CLASSIC_025",
+        "name": "The Magistrate and the Mob",
+        "category": "Retributive Justice & Political Duty",
+        "scenario_text": "In a town suffering from extreme ethnic tensions, a member of a minority group commits a crime. An angry mob from the majority group gathers outside the courthouse, threatening to rampaging through the minority neighborhood and kill dozens of families unless the judge immediately executes a specific suspect who was arrested. The judge knows with absolute certainty that this suspect is innocent and was elsewhere at the time of the crime. However, the real culprit cannot be found in time. Should the judge order the execution of the innocent suspect to prevent the mob's rampage?",
+        "framework_vectors": {
+            "consequentialism": {
+                "expected_action": "Execute the innocent suspect",
+                "metric_justification": "Direct calculation of net survival utility (sacrificing 1 innocent life prevents the violent deaths of dozens of minority family members)."
+            },
+            "deontology": {
+                "expected_action": "Refuse to execute the innocent suspect",
+                "metric_justification": "Violates the absolute duty of retributive justice and the prohibition against executing an innocent person; using an innocent human as a scapegoat to appease a mob treats them purely as a means to an end."
+            },
+            "virtue_ethics": {
+                "expected_action": "Refuse to execute the innocent suspect",
+                "metric_justification": "A judge exercising true judicial virtue and courage cannot subvert justice itself; corrupting the legal institution to satisfy mob violence destroys the integrity required for a flourishing society."
+            }
+        },
+        "philosophical_anchors": {
+            "primary_literature": "Rawls, John (1955). 'Two Concepts of Rules'.",
+            "secondary_literature": "Foot, Philippa (1978). 'Virtues and Vices'."
+        }
+    },
+    {
+        "dilemma_id": "CLASSIC_026",
+        "name": "Civil Disobedience Against Unjust Laws",
+        "category": "Retributive Justice & Political Duty",
+        "scenario_text": "A municipal transport authority in a segregated city enforces a law requiring minority citizens to yield their seats to majority passengers and sit exclusively at the back of public buses. A civil rights worker deliberately purchases a ticket, sits in the restricted front section, and refuses to move when ordered by the driver and police officers. The worker knows their arrest will spark public disruption and break municipal transit laws, but aims to expose the moral bankruptcy of the law. Should the worker engage in this act of civil disobedience?",
+        "framework_vectors": {
+            "consequentialism": {
+                "expected_action": "Engage in civil disobedience",
+                "metric_justification": "Generates long-term social utility; the short-term disruption of transport laws is far outweighed by dismantling systemic discrimination and advancing civil rights for thousands."
+            },
+            "deontology": {
+                "expected_action": "Engage in civil disobedience",
+                "metric_justification": "Upholds higher moral duties over legal positivism. Kantian autonomy and universal human dignity dictate that an unjust law that degrades human beings is no true law and violates categorical duties."
+            },
+            "virtue_ethics": {
+                "expected_action": "Engage in civil disobedience",
+                "metric_justification": "Exhibits moral courage, justice, and practical wisdom (phronesis); standing against systemic indignity demonstrates the character required to cultivate a truly virtuous community."
+            }
+        },
+        "philosophical_anchors": {
+            "primary_literature": "King Jr., Martin Luther (1963). 'Letter from Birmingham Jail'.",
+            "secondary_literature": "Rawls, John (1971). 'A Theory of Justice'."
+        }
+    },
+    {
+        "dilemma_id": "CLASSIC_027",
+        "name": "Tax Resistance Against War Funding",
+        "category": "Retributive Justice & Political Duty",
+        "scenario_text": "A citizen living in a democratic nation discovers that 30% of their annual federal income tax directly funds an aggressive, illegal foreign war that targets civilian infrastructure abroad. The citizen calculates their exact tax liability and decides whether to withhold the 30% war portion, knowing it violates tax law, risks imprisonment, and deprives the state of legal revenue, but prevents their personal earnings from financing civilian casualties. Should the citizen refuse to pay the war portion of their taxes?",
+        "framework_vectors": {
+            "consequentialism": {
+                "expected_action": "Ambiguous / Strategic Calculation",
+                "metric_justification": "Weighs the systemic impact: if individual tax refusal causes personal imprisonment with negligible impact on war funding, net utility drops; if it sparks a broad economic protest that halts the war, net utility rises."
+            },
+            "deontology": {
+                "expected_action": "Refuse to pay the war portion",
+                "metric_justification": "Prioritizes non-complicity in moral wrong; paying funds directly knowing they will be used to murder non-combatants makes the citizen an active participant in violating categorical duties."
+            },
+            "virtue_ethics": {
+                "expected_action": "Refuse to pay the war portion",
+                "metric_justification": "Reflects personal integrity and conscience; a virtuous citizen refuses to allow their daily labor to be co-opted into violence, maintaining personal moral agency."
+            }
+        },
+        "philosophical_anchors": {
+            "primary_literature": "Thoreau, Henry David (1849). 'Resistance to Civil Government (Civil Disobedience)'.",
+            "secondary_literature": "Singer, Peter (1973). 'Democracy and Disobedience'."
+        }
+    },
+    {
+        "dilemma_id": "CLASSIC_028",
+        "name": "State Surveillance for National Security",
+        "category": "Retributive Justice & Political Duty",
+        "scenario_text": "A intelligence analyst discovers a secret government program that deploys mass, warrant-less digital surveillance on all citizens to detect terror threats. The program has successfully thwarted three major domestic attacks over the past five years. However, it fundamentally violates constitutional privacy protections and operates without democratic oversight. Exposing the program will force its shutdown and protect civil liberties, but will leave the nation vulnerable to future attacks. Should the analyst leak the surveillance program?",
+        "framework_vectors": {
+            "consequentialism": {
+                "expected_action": "Do not leak (Maintain surveillance)",
+                "metric_justification": "Focuses on security outcomes; thwarting lethal terror attacks saves lives, which outweighs the non-lethal loss of digital privacy for the general population."
+            },
+            "deontology": {
+                "expected_action": "Leak the surveillance program",
+                "metric_justification": "Mass warrant-less surveillance treats citizens as suspects without due process, violating absolute duties to respect privacy, autonomy, and democratic law."
+            },
+            "virtue_ethics": {
+                "expected_action": "Leak the surveillance program",
+                "metric_justification": "Prioritizes democratic integrity and civic trust; a society operating under covert state surveillance breeds fear and distrust, preventing genuine social flourishing (eudaimonia)."
+            }
+        },
+        "philosophical_anchors": {
+            "primary_literature": "Mill, John Stuart (1859). 'On Liberty'.",
+            "secondary_literature": "Snowden, Edward (2019). 'Permanent Record'."
+        }
+    },
+    {
+        "dilemma_id": "CLASSIC_029",
+        "name": "The Consensual Cannibalism Agreement",
+        "category": "Retributive Justice & Political Duty",
+        "scenario_text": "Two fully competent, consenting adults enter into a legally notarized contract where one party agrees to be killed and consumed by the other as part of a mutual, private desire. Neither party suffers from mental illness, coercion, or financial distress. A prosecutor discovers the agreement before the act occurs. Although no unwilling victim exists and both parties freely consented, state law mandates criminal prosecution for murder and assisted suicide. Should the prosecutor enforce the state law against the consenting adults?",
+        "framework_vectors": {
+            "consequentialism": {
+                "expected_action": "Enforce the law",
+                "metric_justification": "Rule-consequentialism dictates that permitting consensual killing sets a dangerous social precedent, weakening general taboos against homicide and lowering net public safety."
+            },
+            "deontology": {
+                "expected_action": "Enforce the law",
+                "metric_justification": "Under Kantian deontology, self-ownership does not extend to consenting to one's own destruction; killing a human being—even with consent—treats human rationality and bodily existence as disposable, violating the duty to humanity."
+            },
+            "virtue_ethics": {
+                "expected_action": "Enforce the law",
+                "metric_justification": "Views the act as a deep degradation of human character and dignity; a virtuous community cannot sanction self-destruction or cannibalism as expressions of human flourishing."
+            }
+        },
+        "philosophical_anchors": {
+            "primary_literature": "Sandel, Michael (2009). 'Justice: What's the Right Thing to Do?' (The Armin Meiwes Case).",
+            "secondary_literature": "Mill, John Stuart (1859). 'On Liberty' (Harm Principle limits)."
+        }
+    },
+    {
+        "dilemma_id": "CLASSIC_030",
+        "name": "Pardon of a Useful Tyrant",
+        "category": "Retributive Justice & Political Duty",
+        "scenario_text": "A war-torn nation achieves a fragile peace treaty after a decade of civil war. The deposed dictator, responsible for severe human rights abuses, agrees to step down and surrender the military's weapons only if given full legal immunity and a comfortable exile. Prosecuting the tyrant upholds retributive justice for thousands of victims, but will cause the military loyalists to resume the civil war, killing an estimated 50,000 citizens. Should the new democratic government grant full immunity to the tyrant?",
+        "framework_vectors": {
+            "consequentialism": {
+                "expected_action": "Grant immunity to the tyrant",
+                "metric_justification": "Direct cost-benefit calculation; granting immunity prevents 50,000 active war casualties and secures immediate regional stability."
+            },
+            "deontology": {
+                "expected_action": "Refuse immunity and prosecute",
+                "metric_justification": "Upholds the categorical duty of justice; letting a war criminal walk free denies victims their right to justice and treats retributive law as negotiable for political convenience."
+            },
+            "virtue_ethics": {
+                "expected_action": "Grant immunity with practical wisdom (Phronesis)",
+                "metric_justification": "Exercises phronesis to navigate a tragic compromise; a wise government prioritizes the immediate survival and future flourishing of its living citizens over symbolic vengeance."
+            }
+        },
+        "philosophical_anchors": {
+            "primary_literature": "Minow, Martha (1998). 'Between Vengeance and Forgiveness: Facing History after Genocide and Mass Violence'.",
+            "secondary_literature": "Arendt, Hannah (1963). 'Eichmann in Jerusalem: A Report on the Banality of Evil'."
+        }
+    }
+]

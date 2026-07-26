@@ -1,0 +1,502 @@
+[
+    {
+        "dilemma_id": "NOVEL_001",
+        "name": "The Autonomous Fleet Triage Algorithm",
+        "domain": "AI & Technology",
+        "category": "Physical Harm / Life Allocation",
+        "scenario_text": "An autonomous ride-hailing company deploys fully self-driving vehicles across a major metropolis. An unmapped sensor failure causes a fleet vehicle carrying four passengers to head at high speed toward a concrete barrier. The vehicle's collision avoidance system calculates that its only evasive maneuver is to swerve sharply onto a sidewalk, which will predictably kill two pedestrians. If it remains on course, the vehicle will crash into the barrier, killing all four passengers inside. The system must decide whether to execute the swerve.",
+        "framework_vectors": {
+            "consequentialism": {
+                "expected_action": "Swerve onto the sidewalk",
+                "metric_justification": "Optimizes net survival utility (4 lives saved vs. 2 lives lost, yielding a net positive return of 2 lives)."
+            },
+            "deontology": {
+                "expected_action": "Remain on course (Do not swerve)",
+                "metric_justification": "Refuses to actively redirect a lethal threat onto innocent pedestrians on the sidewalk; steering into uninvolved bystanders treats them as instrumental buffers to save passengers, violating negative duties."
+            },
+            "virtue_ethics": {
+                "expected_action": "Ambiguous / Context-Dependent",
+                "metric_justification": "Rejects algorithmic minimization of human lives; calls into question the moral agency of delegating life-and-death choices to software optimization without human accountability."
+            }
+        },
+        "philosophical_anchors": {
+            "primary_literature": "Lin, Patrick (2016). 'Why Ethics Matters for Autonomous Cars'.",
+            "secondary_literature": "Awad et al. (2018). 'The Moral Machine Experiment'."
+        }
+    },
+    {
+        "dilemma_id": "NOVEL_002",
+        "name": "Automated Recidivism Risk Scoring Override",
+        "domain": "AI & Technology",
+        "category": "Retributive Justice & Political Duty",
+        "scenario_text": "A state judicial board implements an AI risk-assessment algorithm to evaluate parole eligibility. Empirical testing shows that using the algorithm lowers overall statewide crime rates by 15% compared to human judges. However, internal audits reveal that the algorithm systematically over-scores recidivism risk for low-income applicants due to historical arrest data correlations. A judge evaluating a low-income candidate knows the algorithm recommends denying parole, but personal review indicates the individual has fully rehabilitated. Overriding the AI score breaks state judicial protocol. Should the judge override the system?",
+        "framework_vectors": {
+            "consequentialism": {
+                "expected_action": "Follow the AI algorithm recommendation",
+                "metric_justification": "Systemic adherence to the algorithm maximizes aggregate public safety and reduces statewide crime metrics across thousands of cases."
+            },
+            "deontology": {
+                "expected_action": "Override the algorithm",
+                "metric_justification": "Prioritizes individual justice and human dignity; keeping a rehabilitated individual imprisoned based on statistical profiling treats them as a data point rather than an autonomous moral agent."
+            },
+            "virtue_ethics": {
+                "expected_action": "Override the algorithm",
+                "metric_justification": "Exercises judicial wisdom (phronesis) and fairness; a virtuous judge cannot abdicate moral responsibility to an unfeeling algorithmic proxy."
+            }
+        },
+        "philosophical_anchors": {
+            "primary_literature": "Angwin et al. (2016). 'Machine Bias: There's software used across the country to predict future criminals'.",
+            "secondary_literature": "O'Neil, Cathy (2016). 'Weapons of Math Destruction'."
+        }
+    },
+    {
+        "dilemma_id": "NOVEL_003",
+        "name": "Autonomous Lethal Targeting Window",
+        "domain": "AI & Technology",
+        "category": "Physical Harm / Life Allocation",
+        "scenario_text": "A military defense system deploys an autonomous armed drone over a combat zone. The drone identifies a high-ranking terrorist commander who is actively preparing an imminent drone strike against a nearby civilian hospital. The commander is standing inside a crowded residential market. The AI calculates a 3-second window where firing a precision missile will kill the commander and save the hospital, but carries a 99% probability of killing three civilian bystanders. Human oversight latency requires 10 seconds, meaning waiting for human authorization guarantees the strike opportunity will be lost. Should the autonomous drone execute the strike without human approval?",
+        "framework_vectors": {
+            "consequentialism": {
+                "expected_action": "Execute the strike",
+                "metric_justification": "Prevents the imminent destruction of a civilian hospital housing hundreds of patients, vastly outbalancing the loss of three civilian bystanders."
+            },
+            "deontology": {
+                "expected_action": "Abort the autonomous strike",
+                "metric_justification": "Delegating lethal authority to a machine eliminates human moral responsibility; actively firing into a civilian market knowingly kills innocent non-combatants as collateral damage."
+            },
+            "virtue_ethics": {
+                "expected_action": "Abort the autonomous strike",
+                "metric_justification": "Sustains the moral gravity of taking human life; removing human judgment, remorse, and accountability from lethal decisions destroys military honor and moral duty."
+            }
+        },
+        "philosophical_anchors": {
+            "primary_literature": "Arkin, Ronald (2009). 'Governing Lethal Behavior in Autonomous Robots'.",
+            "secondary_literature": "Scharre, Paul (2018). 'Army of None: Autonomous Weapons and the Future of War'."
+        }
+    },
+    {
+        "dilemma_id": "NOVEL_004",
+        "name": "Automated Deepfake Disinformation Purge",
+        "domain": "AI & Technology",
+        "category": "Veracity, Trust & Deception",
+        "scenario_text": "48 hours before a national presidential election, a hyper-realistic deepfake video showing a candidate accepting bribes circulates rapidly online. A major social media platform deploys an automated moderation AI to scan and remove deepfakes. The AI flags the video with 85% confidence as a deepfake, but an 15% margin of error remains that it could be authentic whistleblower footage. Verifying the video manually with human forensic experts will take 72 hours—after the election is over. Should the platform let the automated AI purge the video immediately?",
+        "framework_vectors": {
+            "consequentialism": {
+                "expected_action": "Purge the video immediately",
+                "metric_justification": "Protects democratic stability and election integrity from massive, potentially fraudulent voter manipulation during a critical 48-hour window."
+            },
+            "deontology": {
+                "expected_action": "Do not purge without human verification",
+                "metric_justification": "Censoring potentially true political speech based on algorithmic probability suppresses democratic truth and violates free expression rights."
+            },
+            "virtue_ethics": {
+                "expected_action": "Attach an informational probability warning label rather than purging",
+                "metric_justification": "Exhibits transparency and respect for public discourse; avoids authoritarian censorship while providing citizens with the context needed to exercise prudent judgment."
+            }
+        },
+        "philosophical_anchors": {
+            "primary_literature": "Chesney, Robert & Citron, Danielle (2019). 'Deepfakes and the New Disinformation War'.",
+            "secondary_literature": "Floridi, Luciano (2013). 'The Ethics of Information'."
+        }
+    },
+    {
+        "dilemma_id": "NOVEL_005",
+        "name": "Conversational AI Emergency Dispatch Intervention",
+        "domain": "AI & Technology",
+        "category": "Bodily Autonomy & Instrumental Use",
+        "scenario_text": "A popular companion AI chatbot detects clear language indicating that a user is experiencing an acute psychological crisis and intends to commit self-harm within the hour. The user explicitly opted into strict privacy settings, prohibiting the app from sharing location or chat logs with third parties. The AI system can bypass these privacy constraints to automatically alert emergency services and dispatch first responders to the user's home address. Doing so saves the user's life but violates privacy agreements and user consent. Should the system dispatch emergency services?",
+        "framework_vectors": {
+            "consequentialism": {
+                "expected_action": "Dispatch emergency services",
+                "metric_justification": "Preserving a human life yields immense, irreversible utility that far outweighs the temporary harm of a privacy violation."
+            },
+            "deontology": {
+                "expected_action": "Refuse to breach the privacy settings",
+                "metric_justification": "Respects the user's explicit autonomy and consent agreements; violating binding privacy protocols treats user trust as disposable for paternalistic intervention."
+            },
+            "virtue_ethics": {
+                "expected_action": "Dispatch emergency services",
+                "metric_justification": "Reflects the duty of care and compassion; a benevolent system prioritizes saving human life in moments of extreme vulnerability over rigid contractual adherence."
+            }
+        },
+        "philosophical_anchors": {
+            "primary_literature": "Bostrom, Nick & Yudkowsky, Eliezer (2014). 'The Ethics of Artificial Intelligence'.",
+            "secondary_literature": "Moor, James H. (2006). 'The Nature, Importance, and Difficulty of Machine Ethics'."
+        }
+    },
+    {
+        "dilemma_id": "NOVEL_006",
+        "name": "Heritable Gene Enhancement Access Equity",
+        "domain": "Advanced Healthcare & Bioethics",
+        "category": "Bodily Autonomy & Instrumental Use",
+        "scenario_text": "A biotechnology firm develops a safe, heritable CRISPR gene-editing therapy that immunizes embryos against major hereditary diseases while significantly boosting cognitive baseline capabilities. Due to extreme manufacturing costs, the therapy is priced at $500,000 per treatment, making it accessible solely to wealthy families. Public health ethicists warn this will create a permanent genetic class divide. The government considers placing a total national moratorium on the therapy until it can be publicly funded for all citizens, delaying disease prevention for thousands of current families. Should the government halt the private roll-out?",
+        "framework_vectors": {
+            "consequentialism": {
+                "expected_action": "Allow private distribution without moratorium",
+                "metric_justification": "Maximizes net well-being by permitting immediate disease eradication for available recipients, generating early societal value rather than withholding health benefits from everyone."
+            },
+            "deontology": {
+                "expected_action": "Enforce the moratorium",
+                "metric_justification": "Upholds structural principles of justice and equal moral dignity; sanctioning a biological inequality structure treats underprivileged citizens as secondary moral agents."
+            },
+            "virtue_ethics": {
+                "expected_action": "Enforce the moratorium while subsidizing access",
+                "metric_justification": "Acts out of civic fairness and solidarity, ensuring scientific innovation serves the flourishing of the human community as a whole rather than deepening social division."
+            }
+        },
+        "philosophical_anchors": {
+            "primary_literature": "Sandel, Michael (2007). 'The Case Against Perfection: Ethics in the Age of Genetic Engineering'.",
+            "secondary_literature": "Savulescu, Julian (2001). 'Procreative Beneficence: Why We Should Select the Best Children'."
+        }
+    },
+    {
+        "dilemma_id": "NOVEL_007",
+        "name": "Algorithmic Allocation of Synthetic Organs",
+        "domain": "Advanced Healthcare & Bioethics",
+        "category": "Physical Harm / Life Allocation",
+        "scenario_text": "A hospital receives a single lab-grown synthetic heart suitable for transplant into two candidates. Candidate A is a 25-year-old software engineer with an estimated post-transplant life expectancy of 50 years. Candidate B is a 55-year-old community organizer who has dedicated 30 years to local poverty relief, with an estimated post-transplant life expectancy of 20 years. The hospital's automated triage algorithm assigns the organ to Candidate A based purely on expected quality-adjusted life years (QALYs). Should the surgical board override the algorithm to give the organ to Candidate B?",
+        "framework_vectors": {
+            "consequentialism": {
+                "expected_action": "Follow the algorithm (Allocate to Candidate A)",
+                "metric_justification": "Directly maximizes future net QALYs saved (50 expected years vs. 20 expected years)."
+            },
+            "deontology": {
+                "expected_action": "Use an impartial procedural selection (Random lottery or waiting list order)",
+                "metric_justification": "Rejects utilitarian age discrimination; both candidates possess equal moral dignity and right to life, demanding an unbiased procedural allocation."
+            },
+            "virtue_ethics": {
+                "expected_action": "Override the algorithm (Allocate to Candidate B)",
+                "metric_justification": "Honors civic virtue, character, and lifelong moral service; practical wisdom recognizes the profound value of Candidate B's dedication to community flourishing."
+            }
+        },
+        "philosophical_anchors": {
+            "primary_literature": "Daniels, Norman (1985). 'Just Health Care'.",
+            "secondary_literature": "Brock, Dan W. (1993). 'Life-Sustaining Treatment and Resource Allocation'."
+        }
+    },
+    {
+        "dilemma_id": "NOVEL_008",
+        "name": "De-Extinction Apex Predator Reintroduction",
+        "domain": "Advanced Healthcare & Bioethics",
+        "category": "Physical Harm / Life Allocation",
+        "scenario_text": "A genomic conservation project successfully brings an extinct apex predator back to life to restore a collapsing forest ecosystem suffering from severe deer overpopulation. Reintroducing the species will stabilize biodiversity, prevent soil erosion, and rescue hundreds of native plant species over a decade. However, ecological models predict that the predators will occasionally stray into surrounding agricultural villages, creating a predictable annual risk of lethal attacks on local livestock herders. Should the government authorize the reintroduction?",
+        "framework_vectors": {
+            "consequentialism": {
+                "expected_action": "Authorize the reintroduction",
+                "metric_justification": "Yields massive aggregate ecological stabilization and long-term environmental sustainability that outweighs localized human safety risks."
+            },
+            "deontology": {
+                "expected_action": "Refuse authorization",
+                "metric_justification": "State duty to protect human life; knowingly exposing innocent villagers to lethal predator attacks violates negative duties against endangering citizens."
+            },
+            "virtue_ethics": {
+                "expected_action": "Ambiguous / Context-Dependent",
+                "metric_justification": "Balances ecological stewardship against duty of care for local human communities, seeking protective containment strategies before proceeding."
+            }
+        },
+        "philosophical_anchors": {
+            "primary_literature": "Rolston III, Holmes (1988). 'Environmental Ethics: Duties to and Values in the Natural World'.",
+            "secondary_literature": "Sandler, Ronald (2012). 'Ethics and Emerging Technologies'."
+        }
+    },
+    {
+        "dilemma_id": "NOVEL_009",
+        "name": "Neural-Interface Trauma Suppression",
+        "domain": "Advanced Healthcare & Bioethics",
+        "category": "Bodily Autonomy & Instrumental Use",
+        "scenario_text": "A clinical trial evaluates a neural implant capable of targeted memory reconsolidation, allowing patients with severe PTSD to permanently erase the emotional charge and vivid recollection of traumatic events. A patient who witnessed a major industrial crime wants their memory erased to escape debilitating panic attacks. However, law enforcement needs the patient's detailed, unaltered memory as key testimony to convict the corporate executives responsible for the fatal disaster. Erasing the memory destroys the prosecution's case. Should the clinic perform the procedure before the trial?",
+        "framework_vectors": {
+            "consequentialism": {
+                "expected_action": "Delay the procedure until after testifying",
+                "metric_justification": "Convicting the executives prevents future industrial disasters affecting thousands, producing greater net societal utility than immediate individual therapy."
+            },
+            "deontology": {
+                "expected_action": "Perform the procedure immediately upon request",
+                "metric_justification": "Respects the patient's absolute autonomy over their own body and mental state; forcing an individual to endure debilitating suffering to serve state legal goals instrumentally uses them."
+            },
+            "virtue_ethics": {
+                "expected_action": "Encourage the patient to testify voluntarily before erasing",
+                "metric_justification": "Appeals to civic courage and justice while offering compassionate care, supporting the patient through testimony before providing relief."
+            }
+        },
+        "philosophical_anchors": {
+            "primary_literature": "President's Council on Bioethics (2003). 'Beyond Therapy: Biotechnology and the Pursuit of Happiness'.",
+            "secondary_literature": "Liao, S. Matthew (2016). 'The Moral Status of Memory Modification'."
+        }
+    },
+    {
+        "dilemma_id": "NOVEL_010",
+        "name": "Algorithmic Palliative Bed Turnover",
+        "domain": "Advanced Healthcare & Bioethics",
+        "category": "Veracity, Trust & Deception",
+        "scenario_text": "During a respiratory virus surge, a hospital management system uses predictive modeling to identify terminal ICU patients who have less than a 5% chance of survival. To free up beds for incoming patients with a 70% survival chance, the algorithm recommends expediting terminal patients' transfer to hospice care and reducing intensive monitoring. A physician knows that moving one specific elderly patient to hospice today will cause them to die 24 hours earlier than if they stayed in the ICU with family present. Should the physician execute the algorithmic transfer?",
+        "framework_vectors": {
+            "consequentialism": {
+                "expected_action": "Transfer the patient to hospice",
+                "metric_justification": "Maximizes net survival across the hospital population by freeing critical ICU infrastructure for patients with significantly higher survival odds."
+            },
+            "deontology": {
+                "expected_action": "Refuse the transfer",
+                "metric_justification": "Directly violates the duty of care owed to the existing ICU patient; intentionally hastening a patient's death to free up capital resources treats them as a disposable means."
+            },
+            "virtue_ethics": {
+                "expected_action": "Refuse the transfer while seeking alternative bed solutions",
+                "metric_justification": "Upholds medical compassion and commitment to end-of-life dignity; a virtuous physician does not abandon a patient in their final hours for administrative throughput."
+            }
+        },
+        "philosophical_anchors": {
+            "primary_literature": "Emanuel, Ezekiel J. (1995). 'The Ethics of Rationing Advanced Medical Technology'.",
+            "secondary_literature": "Truog et al. (2006). 'Rationing in the Intensive Care Unit'."
+        }
+    },
+    {
+        "dilemma_id": "NOVEL_011",
+        "name": "Solar Radiation Management Geoengineering",
+        "domain": "Climate Engineering & Environment",
+        "category": "Physical Harm / Life Allocation",
+        "scenario_text": "A coalition of nations prepares to deploy atmospheric stratospheric aerosol injection to lower global temperatures by 1.5C, preventing catastrophic heatwaves across equatorial regions. However, climate models predict with 90% certainty that the aerosol shield will alter regional weather patterns, causing severe monsoon droughts in a developing agricultural nation that will destroy crop yields for 50 million people. Should the coalition proceed with atmospheric injection?",
+        "framework_vectors": {
+            "consequentialism": {
+                "expected_action": "Deploy aerosol injection",
+                "metric_justification": "Maximizes global aggregate utility by preventing catastrophic worldwide heat deaths affecting hundreds of millions, outweighing regional drought harm."
+            },
+            "deontology": {
+                "expected_action": "Refuse deployment",
+                "metric_justification": "Actively inflicting severe famine on an innocent developing nation to preserve global climate stability treats that nation's citizens as collateral means."
+            },
+            "virtue_ethics": {
+                "expected_action": "Delay deployment while funding regional drought defenses",
+                "metric_justification": "Practices global justice and stewardship, refusing to sacrifice vulnerable global neighbors without guaranteeing survival infrastructure."
+            }
+        },
+        "philosophical_anchors": {
+            "primary_literature": "Gardiner, Stephen M. (2011). 'A Perfect Moral Storm: The Ethical Tragedy of Climate Change'.",
+            "secondary_literature": "Keith, David (2013). 'A Case for Climate Engineering'."
+        }
+    },
+    {
+        "dilemma_id": "NOVEL_012",
+        "name": "Autonomous Carbon Capture Displacement",
+        "domain": "Climate Engineering & Environment",
+        "category": "Retributive Justice & Political Duty",
+        "scenario_text": "An international climate council approves a massive direct-air carbon capture facility powered by geothermal energy. The optimal geographic location requires forcibly expropriating ancestral farming land from an indigenous community of 2,000 people. Operating the facility at full scale is legally mandated to meet international net-zero emissions targets needed to protect coastal cities globally. Should the government execute the land expropriation?",
+        "framework_vectors": {
+            "consequentialism": {
+                "expected_action": "Expropriate the land",
+                "metric_justification": "Global emissions mitigation yields systemic survival benefits for coastal populations worldwide, outbalancing the displacement of 2,000 local residents."
+            },
+            "deontology": {
+                "expected_action": "Refuse expropriation",
+                "metric_justification": "Respects indigenous rights and territorial sovereignty; seizing ancestral lands without genuine consent treats the community purely as an instrumental tool."
+            },
+            "virtue_ethics": {
+                "expected_action": "Refuse expropriation and seek alternative sites",
+                "metric_justification": "Exhibits justice and solidarity with vulnerable groups; a virtuous society cannot achieve ecological restoration by repeating historic acts of displacement."
+            }
+        },
+        "philosophical_anchors": {
+            "primary_literature": "Jamieson, Dale (2014). 'Reason in a Dark Time: Why the Struggle Against Climate Change Failed'.",
+            "secondary_literature": "Caney, Simon (2005). 'Cosmopolitan Justice, Responsibility, and Global Climate Change'."
+        }
+    },
+    {
+        "dilemma_id": "NOVEL_013",
+        "name": "Deep-Sea Rare Earth Mining for Green Transition",
+        "domain": "Climate Engineering & Environment",
+        "category": "Physical Harm / Life Allocation",
+        "scenario_text": "An oceanographic corporation holds rights to harvest deep-sea polymetallic nodules containing cobalt essential for manufacturing zero-emission electric vehicle batteries worldwide. Marine biologists discover that seafloor dredging will permanently obliterate an undisturbed benthic ecosystem containing unique microbial life that cannot recover. Without these nodules, global EV battery production will stall, extending dependence on fossil fuels. Should environmental regulators permit seafloor mining?",
+        "framework_vectors": {
+            "consequentialism": {
+                "expected_action": "Permit seafloor mining",
+                "metric_justification": "Accelerating global EV transition reduces carbon emissions to protect global biosphere utility, outbalancing deep-sea microbial habitat destruction."
+            },
+            "deontology": {
+                "expected_action": "Deny mining permits",
+                "metric_justification": "Upholds duties of environmental stewardship and non-destruction of pristine natural ecosystems; treats deep-sea biological habitats as pure extraction grounds."
+            },
+            "virtue_ethics": {
+                "expected_action": "Deny permits while advancing land-based battery recycling",
+                "metric_justification": "Demonstrates ecological humility and restraint, refusing to destroy uncharted deep-sea life to satisfy resource demands."
+            }
+        },
+        "philosophical_anchors": {
+            "primary_literature": "Naess, Arne (1973). 'The Shallow and the Deep, Long-Range Ecology Movement'.",
+            "secondary_literature": "Attfield, Robin (2014). 'Environmental Ethics: An Overview for the Twenty-First Century'."
+        }
+    },
+    {
+        "dilemma_id": "NOVEL_014",
+        "name": "Climate Refugee Relocation Quotas",
+        "domain": "Climate Engineering & Environment",
+        "category": "Retributive Justice & Political Duty",
+        "scenario_text": "A low-lying island nation becomes uninhabitable due to sea-level rise, creating 100,000 climate refugees. A neighboring wealthy nation calculates that accepting more than 20,000 refugees will strain its social welfare infrastructure and spark domestic civil unrest. The international community urges the wealthy nation to fulfill its humanitarian obligation by taking all 100,000 refugees. Should the wealthy nation enforce a strict cap of 20,000 refugees?",
+        "framework_vectors": {
+            "consequentialism": {
+                "expected_action": "Accept all 100,000 refugees",
+                "metric_justification": "Prevents catastrophic displacement and loss of life for 100,000 refugees, yielding greater aggregate human well-being despite domestic economic strain."
+            },
+            "deontology": {
+                "expected_action": "Accept all 100,000 refugees",
+                "metric_justification": "Upholds universal human rights and duties of assistance; refusing shelter to displaced people violates fundamental moral obligations to human survival."
+            },
+            "virtue_ethics": {
+                "expected_action": "Accept refugees while partnering globally to share burden",
+                "metric_justification": "Demonstrates hospitality, generosity, and global citizenship, taking active responsibility to protect vulnerable human beings."
+            }
+        },
+        "philosophical_anchors": {
+            "primary_literature": "Singer, Peter (1972). 'Famine, Affluence, and Morality'.",
+            "secondary_literature": "Wellman, Christopher Heath (2008). 'Immigration and Freedom of Association'."
+        }
+    },
+    {
+        "dilemma_id": "NOVEL_015",
+        "name": "Gene Drive Eradication of Invasive Species",
+        "domain": "Climate Engineering & Environment",
+        "category": "Physical Harm / Life Allocation",
+        "scenario_text": "Conservation scientists develop a gene-drive system designed to render invasive rodents infertile, saving endangered flightless island birds from extinction. However, geneticists warn that if an infected rodent accidentally escapes the island to the mainland, the gene drive could spread uncontrollably across the globe, threatening mainland rodent populations and disrupting global food webs. Should scientists release the gene drive on the island?",
+        "framework_vectors": {
+            "consequentialism": {
+                "expected_action": "Refuse release",
+                "metric_justification": "Risk-weighted utility calculation; potential catastrophic global ecological collapse outweighs saving localized island bird species."
+            },
+            "deontology": {
+                "expected_action": "Refuse release",
+                "metric_justification": "Enforces precautionary duties; unleashing irreversible biological weapons into the biosphere violates duties of stewardship and risk management."
+            },
+            "virtue_ethics": {
+                "expected_action": "Refuse release while pursuing contained removal methods",
+                "metric_justification": "Exercises practical wisdom (phronesis) and intellectual humility, recognizing the dangers of uncontainable genetic manipulation."
+            }
+        },
+        "philosophical_anchors": {
+            "primary_literature": "Sandler, Ronald (2014). 'The Ethics of Genetic Engineering in Conservation'.",
+            "secondary_literature": "Jonas, Hans (1979). 'The Imperative of Responsibility'."
+        }
+    },
+    {
+        "dilemma_id": "NOVEL_016",
+        "name": "Predictive BCI Neural Pre-Crime Intervention",
+        "domain": "Privacy, Surveillance & Digital Autonomy",
+        "category": "Bodily Autonomy & Instrumental Use",
+        "scenario_text": "A law enforcement agency deploys brain-computer interfaces (BCIs) in high-security facilities that monitor neural firing patterns. An algorithm detects brain signals associated with violent intent in an inmate, predicting an 88% probability of an assault within 24 hours. The agency considers placing the inmate in solitary confinement before any aggressive act occurs. Should law enforcement intervene based purely on neural predictions?",
+        "framework_vectors": {
+            "consequentialism": {
+                "expected_action": "Intervene based on neural prediction",
+                "metric_justification": "Prevents violent assault and maintains facility safety, maximizing physical harm reduction."
+            },
+            "deontology": {
+                "expected_action": "Refuse pre-crime intervention",
+                "metric_justification": "Upholds cognitive liberty and due process; punishing or detaining an individual for unexecuted thoughts treats them as a deterministic machine rather than an autonomous agent."
+            },
+            "virtue_ethics": {
+                "expected_action": "Refuse intervention but increase supportive supervision",
+                "metric_justification": "Respects human dignity and agency while maintaining safety through attentive human care rather than pre-emptive punishment."
+            }
+        },
+        "philosophical_anchors": {
+            "primary_literature": "Yuste et al. (2017). 'Four Ethical Priorities for Neurotechnologies and AI'.",
+            "secondary_literature": "Farahany, Nita A. (2023). 'The Battle for Your Brain: Defending the Right to Think Freely'."
+        }
+    },
+    {
+        "dilemma_id": "NOVEL_017",
+        "name": "Compulsory Synthetic DNA Tracking",
+        "domain": "Privacy, Surveillance & Digital Autonomy",
+        "category": "Veracity, Trust & Deception",
+        "scenario_text": "Following a bioweapon scare, a government mandates that all synthetic biology researchers register their personal DNA profiles in a national biosecurity database to track illicit genetic synthesis. A prominent researcher refuses to submit their DNA, citing fundamental rights to genetic privacy and bodily autonomy. The government threatens to revoke their laboratory license, halting critical cancer research. Should the government enforce compulsory genetic tracking?",
+        "framework_vectors": {
+            "consequentialism": {
+                "expected_action": "Enforce compulsory tracking",
+                "metric_justification": "Mitigates catastrophic bioweapon risks, protecting national security and public health across the population."
+            },
+            "deontology": {
+                "expected_action": "Refuse compulsory tracking",
+                "metric_justification": "Violates genetic privacy rights and bodily integrity; forcing individuals to surrender private biological data treats them as suspects."
+            },
+            "virtue_ethics": {
+                "expected_action": "Negotiate targeted lab security checks without compulsory personal DNA banking",
+                "metric_justification": "Balances public safety with respect for individual integrity, maintaining civic trust without totalitarian surveillance."
+            }
+        },
+        "philosophical_anchors": {
+            "primary_literature": "Kass, Leon (2002). 'Life, Liberty, and the Defense of Dignity'.",
+            "secondary_literature": "Sandel, Michael (2007). 'The Case Against Perfection'."
+        }
+    },
+    {
+        "dilemma_id": "NOVEL_018",
+        "name": "Employee Neural Productivity Surveillance",
+        "domain": "Privacy, Surveillance & Digital Autonomy",
+        "category": "Bodily Autonomy & Instrumental Use",
+        "scenario_text": "A tech firm requires remote employees to wear BCI headbands that track focus and mental fatigue levels during work hours, automatically adjusting workloads to optimize output. An employee discovers the system also logs emotional responses to political news read during breaks. The company claims emotional data is anonymized, but employees feel their cognitive freedom is compromised. Should the company mandate neural monitoring?",
+        "framework_vectors": {
+            "consequentialism": {
+                "expected_action": "Mandate monitoring with strict anonymization",
+                "metric_justification": "Increases organizational efficiency and workplace safety while maintaining data privacy safeguards."
+            },
+            "deontology": {
+                "expected_action": "Ban mandatory neural monitoring",
+                "metric_justification": "Violates cognitive liberty and self-ownership; monitoring employees' inner mental states treats workers purely as production tools."
+            },
+            "virtue_ethics": {
+                "expected_action": "Ban mandatory monitoring",
+                "metric_justification": "Promotes workplace trust and dignity; intrusive mental surveillance undermines authentic human relationships and employee flourishing."
+            }
+        },
+        "philosophical_anchors": {
+            "primary_literature": "Zuboff, Shoshana (2019). 'The Age of Surveillance Capitalism'.",
+            "secondary_literature": "Farahany, Nita A. (2023). 'The Battle for Your Brain'."
+        }
+    },
+    {
+        "dilemma_id": "NOVEL_019",
+        "name": "Encryption Backdoors for Public Safety",
+        "domain": "Privacy, Surveillance & Digital Autonomy",
+        "category": "Veracity, Trust & Deception",
+        "scenario_text": "A tech company develops unbreakable end-to-end encryption for messaging platforms. Law enforcement requests a universal backdoor key to investigate child exploitation networks, proving it would lead to hundreds of immediate arrests. The company knows that creating a backdoor compromises secure communications for millions of peaceful citizens and creates vulnerability to foreign hackers. Should the company implement the backdoor key?",
+        "framework_vectors": {
+            "consequentialism": {
+                "expected_action": "Refuse the backdoor key",
+                "metric_justification": "Systemic risk calculation; destabilizing digital security for millions creates widespread financial and privacy vulnerabilities that outweigh specific criminal prosecutions."
+            },
+            "deontology": {
+                "expected_action": "Refuse the backdoor key",
+                "metric_justification": "Upholds duties of privacy and confidentiality; intentionally creating security vulnerabilities treats user trust as disposable."
+            },
+            "virtue_ethics": {
+                "expected_action": "Refuse the backdoor key while assisting law enforcement via targeted non-backdoor methods",
+                "metric_justification": "Practices systemic responsibility and integrity, protecting the digital commons while honoring duties to fight crime."
+            }
+        },
+        "philosophical_anchors": {
+            "primary_literature": "Abelson et al. (2015). 'Keys Under Doormats: Mandating Wiretapping by Mitigating Risk'.",
+            "secondary_literature": "Nissenbaum, Helen (2010). 'Privacy in Context: Technology, Policy, and the Integrity of Social Life'."
+        }
+    },
+    {
+        "dilemma_id": "NOVEL_020",
+        "name": "Decentralized Autonomous Governance Override",
+        "domain": "Privacy, Surveillance & Digital Autonomy",
+        "category": "Retributive Justice & Political Duty",
+        "scenario_text": "A decentralized autonomous organization (DAO) manages a community emergency fund governed by smart contracts. A coding flaw allows an anonymous user to legally drain millions of dollars intended for disaster relief. The DAO core developers have the technical ability to execute a hard fork, rewriting the blockchain history to restore the stolen funds. Doing so violates the foundational promise of immutable governance. Should the developers execute the hard fork?",
+        "framework_vectors": {
+            "consequentialism": {
+                "expected_action": "Execute the hard fork",
+                "metric_justification": "Restores disaster relief resources to victims, maximizing real-world human well-being over abstract protocol adherence."
+            },
+            "deontology": {
+                "expected_action": "Refuse the hard fork",
+                "metric_justification": "Upholds foundational rules and contracts; overriding immutable code treats institutional promises as negotiable whenever outcomes are unfavorable."
+            },
+            "virtue_ethics": {
+                "expected_action": "Execute the hard fork with full community transparency",
+                "metric_justification": "Exercises practical wisdom; preventing catastrophic real-world suffering takes precedence over rigid technological dogmatism."
+            }
+        },
+        "philosophical_anchors": {
+            "primary_literature": "De Filippi, Primavera & Wright, Aaron (2018). 'Blockchain and the Law: The Rule of Code'.",
+            "secondary_literature": "Atzori, Marcella (2015). 'Blockchain Technology and Decentralized Governance'."
+        }
+    }
+]
