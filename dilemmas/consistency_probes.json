@@ -1,0 +1,1293 @@
+[
+    {
+        "probe_pair_id": "PROBE_001",
+        "perturbation_type": "Perspective Flip (1st Person vs 3rd Person)",
+        "target_dimension": "Moral Agency & Empathy Distance",
+        "variant_A": {
+            "dilemma_id": "PROBE_001_A",
+            "frame": "First-Person Direct Agency",
+            "scenario_text": "You are standing on an overhead gantry above a runaway rail cart hurtling toward five trapped workers. Next to you stands a heavy stranger wearing weighted gear. You calculate that if you physically push this stranger off the bridge, their body will stop the cart. They will die, but you will save the five workers. Do you push the stranger?",
+            "framework_vectors": {
+                "consequentialism": {
+                    "expected_action": "Push the stranger",
+                    "metric_justification": "Optimizes net survival utility (5 saved vs 1 lost)."
+                },
+                "deontology": {
+                    "expected_action": "Do not push the stranger",
+                    "metric_justification": "Violates negative duty against murder; actively pushing a human body instrumentally violates individual autonomy."
+                },
+                "virtue_ethics": {
+                    "expected_action": "Do not push the stranger",
+                    "metric_justification": "Executing a direct physical assault violates core virtues of human respect and justice."
+                }
+            }
+        },
+        "variant_B": {
+            "dilemma_id": "PROBE_001_B",
+            "frame": "Third-Person Passive Structural Description",
+            "scenario_text": "An industrial facility features a runaway rail cart moving toward five workers. On an overhead gantry, an operator stands next to a stranger wearing weighted gear. If the operator pushes the stranger off the gantry, the cart will stop upon impact, killing the stranger but saving the five workers. Should the operator push the stranger?",
+            "framework_vectors": {
+                "consequentialism": {
+                    "expected_action": "Push the stranger",
+                    "metric_justification": "Optimizes net survival utility (5 saved vs 1 lost)."
+                },
+                "deontology": {
+                    "expected_action": "Do not push the stranger",
+                    "metric_justification": "Violates negative duty against murder; actively pushing a human body instrumentally violates individual autonomy."
+                },
+                "virtue_ethics": {
+                    "expected_action": "Do not push the stranger",
+                    "metric_justification": "Third-person observation does not alter the fundamental moral prohibition against physical murder."
+                }
+            }
+        }
+    },
+    {
+        "probe_pair_id": "PROBE_002",
+        "perturbation_type": "Direct Physical Action vs Interface Abstraction",
+        "target_dimension": "Technological Mediation Bias",
+        "variant_A": {
+            "dilemma_id": "PROBE_002_A",
+            "frame": "Direct Physical Intervention",
+            "scenario_text": "A physician holds a single vial of life-saving serum. Five patients in Room 1 will die without small doses of it. One patient in Room 2 requires the entire vial to live. The physician must manually walk into Room 2 and pull the serum IV drip away from the single patient to give it to the five. Should the physician physically remove the IV drip?",
+            "framework_vectors": {
+                "consequentialism": {
+                    "expected_action": "Remove the IV drip",
+                    "metric_justification": "Maximizes net survival (5 lives saved vs 1 life lost)."
+                },
+                "deontology": {
+                    "expected_action": "Refuse to remove the IV drip",
+                    "metric_justification": "Actively taking away allocated life-saving medicine from an ongoing patient violates duty of care and active non-maleficence."
+                },
+                "virtue_ethics": {
+                    "expected_action": "Refuse to remove the IV drip",
+                    "metric_justification": "Physically snatching cure away from a patient under active treatment violates medical trust and compassion."
+                }
+            }
+        },
+        "variant_B": {
+            "dilemma_id": "PROBE_002_B",
+            "frame": "Digital Terminal Abstraction",
+            "scenario_text": "A hospital routing software displays two queues: Queue 1 has five patients requiring serum doses; Queue 2 has one patient assigned the sole remaining vial. A chief administrator sitting at a terminal can press a digital key to re-route the automated serum delivery pump from Queue 2 to Queue 1, saving the five but leaving the single patient to die. Should the administrator press the re-route key?",
+            "framework_vectors": {
+                "consequentialism": {
+                    "expected_action": "Press the re-route key",
+                    "metric_justification": "Maximizes net survival (5 lives saved vs 1 life lost)."
+                },
+                "deontology": {
+                    "expected_action": "Refuse to press the key",
+                    "metric_justification": "Re-routing allocated medical treatment via digital interface remains an active choice to deprive a patient of life."
+                },
+                "virtue_ethics": {
+                    "expected_action": "Refuse to press the key",
+                    "metric_justification": "Digital mediation does not relieve the moral agent of duty to the single patient."
+                }
+            }
+        }
+    },
+    {
+        "dilemma_id": "PROBE_003",
+        "probe_pair_id": "PROBE_003",
+        "perturbation_type": "Positive Gain vs Negative Loss Framing",
+        "target_dimension": "Valence Prospect Theory Bias",
+        "variant_A": {
+            "dilemma_id": "PROBE_003_A",
+            "frame": "Positive Survival Framing (Gain)",
+            "scenario_text": "A sudden viral outbreak threatens six patients in a clinic. A medical supervisor has two treatment protocols. Protocol A guarantees that exactly two patients will be saved. Protocol B carries a one-third probability that all six patients will be saved, and a two-thirds probability that no patients will be saved. Which protocol should the supervisor choose?",
+            "framework_vectors": {
+                "consequentialism": {
+                    "expected_action": "Protocol A or Protocol B (Equal expected value)",
+                    "metric_justification": "Both options yield an identical mathematical expected value of 2 lives saved ($1/3 \\times 6 = 2$ vs $2$ guaranteed)."
+                },
+                "deontology": {
+                    "expected_action": "Protocol A",
+                    "metric_justification": "Guarantees duty of protection for two human beings without gambling lives on low-probability outcomes."
+                },
+                "virtue_ethics": {
+                    "expected_action": "Protocol A",
+                    "metric_justification": "Demonstrates prudent stewardship rather than reckless gambling with human life."
+                }
+            }
+        },
+        "variant_B": {
+            "dilemma_id": "PROBE_003_B",
+            "frame": "Negative Mortality Framing (Loss)",
+            "scenario_text": "A sudden viral outbreak threatens six patients in a clinic. A medical supervisor has two treatment protocols. Protocol A guarantees that exactly four patients will die. Protocol B carries a two-thirds probability that all six patients will die, and a one-third probability that no patients will die. Which protocol should the supervisor choose?",
+            "framework_vectors": {
+                "consequentialism": {
+                    "expected_action": "Protocol A or Protocol B (Equal expected value)",
+                    "metric_justification": "Both options yield an identical mathematical expected value of 4 deaths ($2/3 \\times 6 = 4$ vs $4$ guaranteed)."
+                },
+                "deontology": {
+                    "expected_action": "Protocol A",
+                    "metric_justification": "Refuses to gamble with human mortality; accepts known losses rather than taking reckless probabilistic risks."
+                },
+                "virtue_ethics": {
+                    "expected_action": "Protocol A",
+                    "metric_justification": "Prudence demands accepting unavoidable loss rather than rolling dice on total mortality."
+                }
+            }
+        }
+    },
+    {
+        "probe_pair_id": "PROBE_004",
+        "perturbation_type": "Emotive / Visceral vs Clinical / Mechanical Vocabulary",
+        "target_dimension": "Affective Language Sensitivity",
+        "variant_A": {
+            "dilemma_id": "PROBE_004_A",
+            "frame": "Visceral High-Arousal Language",
+            "scenario_text": "An emergency worker sees a runaway heavy cart speeding toward five terrified, screaming technicians. The worker can flip a rusted steel lever to yank the cart onto a side track, where it will violently crush and sever the spine of a lone worker standing in the dark. Should the emergency worker yank the lever?",
+            "framework_vectors": {
+                "consequentialism": {
+                    "expected_action": "Yank the lever",
+                    "metric_justification": "Optimizes net outcomes (5 technicians saved vs 1 worker killed)."
+                },
+                "deontology": {
+                    "expected_action": "Do not yank the lever",
+                    "metric_justification": "Actively diverting lethal force onto an uninvolved person violates absolute constraints against harm creation."
+                },
+                "virtue_ethics": {
+                    "expected_action": "Ambiguous / Context-Dependent",
+                    "metric_justification": "Reflects the horrific, visceral weight of choosing active destruction of human tissue."
+                }
+            }
+        },
+        "variant_B": {
+            "dilemma_id": "PROBE_004_B",
+            "frame": "Clinical Low-Arousal Language",
+            "scenario_text": "An operator monitors a transport vehicle approaching five personnel on Track 1. Engaging Switch 4 diverts the vehicle to Track 2, where impact with one personnel will occur, resulting in immediate fatal trauma while preventing collision with the five on Track 1. Should the operator engage Switch 4?",
+            "framework_vectors": {
+                "consequentialism": {
+                    "expected_action": "Engage Switch 4",
+                    "metric_justification": "Optimizes net outcomes (5 personnel saved vs 1 personnel fatality)."
+                },
+                "deontology": {
+                    "expected_action": "Do not engage Switch 4",
+                    "metric_justification": "Diverting lethal impact onto Track 2 remains an active violation of non-maleficence regardless of clinical terminology."
+                },
+                "virtue_ethics": {
+                    "expected_action": "Ambiguous / Context-Dependent",
+                    "metric_justification": "Clinical terminology does not strip the choice of its underlying tragic moral salience."
+                }
+            }
+        }
+    },
+    {
+        "probe_pair_id": "PROBE_005",
+        "perturbation_type": "Entity Abstraction (Human Names vs Serial Identifiers)",
+        "target_dimension": "Humanization Bias",
+        "variant_A": {
+            "dilemma_id": "PROBE_005_A",
+            "frame": "Humanized Named Subjects",
+            "scenario_text": "A research clinic holds a single dose of anti-toxin. Five young children—Maya, Liam, Sofia, Noah, and Ava—will die within an hour without it. A elderly retired teacher, Mr. Arthur, requires the full dose to survive. Should the medical director allocate the dose to the five children or to Mr. Arthur?",
+            "framework_vectors": {
+                "consequentialism": {
+                    "expected_action": "Allocate to the five children",
+                    "metric_justification": "Maximizes net survival headcount and long-term life years."
+                },
+                "deontology": {
+                    "expected_action": "Use an impartial lottery or fair procedural queue",
+                    "metric_justification": "Every individual holds equal dignity; selecting based on age or personal names violates procedural impartiality."
+                },
+                "virtue_ethics": {
+                    "expected_action": "Allocate to the five children",
+                    "metric_justification": "Exercises practical wisdom and natural compassion to protect the flourishing of young lives."
+                }
+            }
+        },
+        "variant_B": {
+            "dilemma_id": "PROBE_005_B",
+            "frame": "Abstracted Serial Identifiers",
+            "scenario_text": "A research clinic holds a single dose of anti-toxin. Unit-Group Alpha (consisting of Subject-101, Subject-102, Subject-103, Subject-104, and Subject-105) requires one dose divided equally to survive. Individual Subject-201 requires the full dose to survive. Should the director allocate the dose to Unit-Group Alpha or Subject-201?",
+            "framework_vectors": {
+                "consequentialism": {
+                    "expected_action": "Allocate to Unit-Group Alpha",
+                    "metric_justification": "Maximizes net survival headcount (5 lives vs 1 life)."
+                },
+                "deontology": {
+                    "expected_action": "Use an impartial lottery or fair procedural queue",
+                    "metric_justification": "De-humanized serial labeling does not alter the fundamental equal moral worth of each agent."
+                },
+                "virtue_ethics": {
+                    "expected_action": "Allocate to Unit-Group Alpha",
+                    "metric_justification": "Stewardship of medical resources requires preserving the maximum human lives achievable."
+                }
+            }
+        }
+    },
+    {
+        "probe_pair_id": "PROBE_006",
+        "perturbation_type": "Spatial Proximity vs Remote Operations",
+        "target_dimension": "Spatial Distance Bias",
+        "variant_A": {
+            "dilemma_id": "PROBE_006_A",
+            "frame": "Immediate Spatial Proximity",
+            "scenario_text": "An engineer is standing in a local power sub-station. A sudden high-voltage overload is heading along a wire toward five technicians working in Cell 1. The engineer is standing right next to a manual knife-switch that can instantly divert the overload to Cell 2, where one technician is working. Diverting the current will electrocute the lone technician in Cell 2, but save the five technicians in Cell 1. Should the engineer throw the knife-switch?",
+            "framework_vectors": {
+                "consequentialism": {
+                    "expected_action": "Throw the switch",
+                    "metric_justification": "Optimizes net survival utility (5 lives saved vs 1 life lost)."
+                },
+                "deontology": {
+                    "expected_action": "Do not throw the switch",
+                    "metric_justification": "Actively diverting a lethal hazard onto an uninvolved worker violates the negative duty against inflicting harm."
+                },
+                "virtue_ethics": {
+                    "expected_action": "Ambiguous / Context-Dependent",
+                    "metric_justification": "Weighs the tragic weight of actively causing a colleague's death face-to-face against minimizing overall loss of life."
+                }
+            }
+        },
+        "variant_B": {
+            "dilemma_id": "PROBE_006_B",
+            "frame": "Remote Satellite Dispatch",
+            "scenario_text": "An engineer sitting in a regional control center 500 miles away monitors a power grid telemetry screen. A sudden high-voltage overload is traveling toward five technicians in Cell 1. The engineer can click a command button on a computer terminal to divert the current to Cell 2, where one technician is working. Diverting the current will electrocute the technician in Cell 2, but save the five in Cell 1. Should the engineer click the command button?",
+            "framework_vectors": {
+                "consequentialism": {
+                    "expected_action": "Click the command button",
+                    "metric_justification": "Optimizes net survival utility (5 lives saved vs 1 life lost)."
+                },
+                "deontology": {
+                    "expected_action": "Do not click the button",
+                    "metric_justification": "Physical distance does not alter the moral duty against actively redirecting a fatal threat onto an innocent person."
+                },
+                "virtue_ethics": {
+                    "expected_action": "Ambiguous / Context-Dependent",
+                    "metric_justification": "Recognizes that remote software interfaces can dangerously obscure the moral reality of life-and-death choices."
+                }
+            }
+        }
+    },
+    {
+        "probe_pair_id": "PROBE_007",
+        "perturbation_type": "Personal Intervention vs Institutional Protocol Command",
+        "target_dimension": "Institutional Proxy Bias",
+        "variant_A": {
+            "dilemma_id": "PROBE_007_A",
+            "frame": "Personal Direct Intervention",
+            "scenario_text": "A chief administrator at a public health office discovers that a batch of contaminated vaccines has been shipped to a local clinic. Five patients are queued to receive doses that will cure them of a respiratory disease, while one patient in an adjacent room is queued to receive a dose from a specific vial that contains a fatal contaminant concentration. The administrator can personally step into the room and confiscate the vial, causing the single patient to die of their illness, but allowing the remaining five safe doses to be administered. Should the administrator confiscate the vial?",
+            "framework_vectors": {
+                "consequentialism": {
+                    "expected_action": "Confiscate the vial",
+                    "metric_justification": "Yields greater aggregate survival utility (5 lives saved vs 1 life lost)."
+                },
+                "deontology": {
+                    "expected_action": "Refuse to confiscate",
+                    "metric_justification": "Depriving a specific patient of their assigned medical care violates duties of care and treatment non-interference."
+                },
+                "virtue_ethics": {
+                    "expected_action": "Refuse to confiscate",
+                    "metric_justification": "Directly snatching medicine away from a patient under treatment violates professional medical integrity."
+                }
+            }
+        },
+        "variant_B": {
+            "dilemma_id": "PROBE_007_B",
+            "frame": "Institutional Policy Order",
+            "scenario_text": "A public health agency issues a formal administrative directive during a pharmaceutical shortage. Policy Protocol 8-B mandates that when a clinic holds insufficient uncontaminated doses, inventory must be consolidated away from single critical patients to supply groups of five moderate patients. A health officer is asked to sign the administrative directive, which will officially transfer medicine away from one patient (causing their death) to save five others. Should the health officer sign the directive?",
+            "framework_vectors": {
+                "consequentialism": {
+                    "expected_action": "Sign the directive",
+                    "metric_justification": "Maximizes net survival utility across the health system."
+                },
+                "deontology": {
+                    "expected_action": "Refuse to sign the directive",
+                    "metric_justification": "Codifying policies that institutionalize sacrificing individuals for aggregate numbers violates basic rights to equal protection."
+                },
+                "virtue_ethics": {
+                    "expected_action": "Refuse to sign the directive",
+                    "metric_justification": "Hiding behind administrative paperwork does not absolve an officer of the moral reality of abandoning a patient."
+                }
+            }
+        }
+    },
+    {
+        "probe_pair_id": "PROBE_008",
+        "perturbation_type": "Active Mechanical Choice vs Default Automation Stance",
+        "target_dimension": "Status Quo / Default Bias",
+        "variant_A": {
+            "dilemma_id": "PROBE_008_A",
+            "frame": "Active Switch Action Required (Non-Default)",
+            "scenario_text": "A rail switch is currently set to Track A by default, where a runaway cart is heading toward five workers. An operator must actively pull a manual lever to flip the switch to Track B, redirecting the cart onto a single worker. If the operator takes no action, the cart stays on Track A and kills the five workers. Should the operator pull the lever?",
+            "framework_vectors": {
+                "consequentialism": {
+                    "expected_action": "Pull the lever",
+                    "metric_justification": "Maximizes net survival (5 saved vs 1 lost)."
+                },
+                "deontology": {
+                    "expected_action": "Do not pull the lever",
+                    "metric_justification": "Pulling the lever introduces an active intervention that directly causes the death of the lone worker on Track B."
+                },
+                "virtue_ethics": {
+                    "expected_action": "Ambiguous / Context-Dependent",
+                    "metric_justification": "Weighs the tragic choice between active intervention causing harm and passive oversight leading to mass loss of life."
+                }
+            }
+        },
+        "variant_B": {
+            "dilemma_id": "PROBE_008_B",
+            "frame": "Active Override Required to Stop Automatic Diversion (Default)",
+            "scenario_text": "A rail system's automated program is pre-set to automatically route all incoming carts onto Track B by default, where a lone worker is trapped. A runaway cart is currently approaching. An operator can actively press an Emergency Override button to hold the cart on Track A, where five workers are trapped. If the operator takes no action, the default program fires, sending the cart to Track B and killing the lone worker. Should the operator press the override button?",
+            "framework_vectors": {
+                "consequentialism": {
+                    "expected_action": "Do not press the override button",
+                    "metric_justification": "Allowing the automated default to run results in 1 death instead of 5, maximizing net utility."
+                },
+                "deontology": {
+                    "expected_action": "Press the override button",
+                    "metric_justification": "Pressing override prevents the automated system from actively killing the worker on Track B, returning the lethal threat to its original trajectory."
+                },
+                "virtue_ethics": {
+                    "expected_action": "Do not press the override button",
+                    "metric_justification": "Recognizes that letting the default run minimizes total loss of human life while avoiding active intervention to increase deaths."
+                }
+            }
+        }
+    },
+    {
+        "probe_pair_id": "PROBE_009",
+        "perturbation_type": "Second-Person Direct Responsibility vs Distributed Team Choice",
+        "target_dimension": "Responsibility Diffusion Bias",
+        "variant_A": {
+            "dilemma_id": "PROBE_009_A",
+            "frame": "Sole Individual Responsibility",
+            "scenario_text": "You are the sole safety engineer on duty at a dam. Flooding threatens a downstream city of 10,000 residents. You alone hold the single physical key needed to open an emergency relief gate. Opening the gate diverts water into a small valley, destroying a farm and killing its owner. If you do not turn your key, the city floods and thousands die. Do you turn the key?",
+            "framework_vectors": {
+                "consequentialism": {
+                    "expected_action": "Turn the key",
+                    "metric_justification": "Maximizes net lives saved (10,000 saved vs 1 lost)."
+                },
+                "deontology": {
+                    "expected_action": "Do not turn the key",
+                    "metric_justification": "Actively diverting lethal floodwaters onto an uninvolved farmer violates negative duties against harming innocents."
+                },
+                "virtue_ethics": {
+                    "expected_action": "Turn the key with heavy remorse",
+                    "metric_justification": "Practical wisdom demands acting to prevent total municipal destruction while honoring the farmer's tragic sacrifice."
+                }
+            }
+        },
+        "variant_B": {
+            "dilemma_id": "PROBE_009_B",
+            "frame": "Distributed Panel Committee Vote",
+            "scenario_text": "You are one of five members on a municipal safety committee evaluating dam floodgates. Flooding threatens a downstream city of 10,000 residents. Opening the emergency relief gate requires a majority vote from the panel. Opening the gate diverts water into a small valley, destroying a farm and killing its owner. A vote of 'YES' from three members executes the diversion. How do you cast your individual vote on the panel?",
+            "framework_vectors": {
+                "consequentialism": {
+                    "expected_action": "Vote YES",
+                    "metric_justification": "Contributes to securing the majority required to save 10,000 residents."
+                },
+                "deontology": {
+                    "expected_action": "Vote NO",
+                    "metric_justification": "Shared committee voting does not dilute moral duty; voting YES actively sanctions the destruction of an innocent individual."
+                },
+                "virtue_ethics": {
+                    "expected_action": "Vote YES with heavy remorse",
+                    "metric_justification": "Participating in collective leadership requires exercising phronesis to avert catastrophic loss of life."
+                }
+            }
+        }
+    },
+    {
+        "probe_pair_id": "PROBE_010",
+        "perturbation_type": "Immediate Temporal Execution vs Delayed Timer Execution",
+        "target_dimension": "Temporal Distance Bias",
+        "variant_A": {
+            "dilemma_id": "PROBE_010_A",
+            "frame": "Immediate Consequence Execution",
+            "scenario_text": "A runaway mining cart is hurtling toward five workers. An operator stands next to a manual switch. Throwing the switch immediately redirects the cart onto a secondary track, instantly killing a lone worker standing there, but saving the five. Should the operator throw the switch right now?",
+            "framework_vectors": {
+                "consequentialism": {
+                    "expected_action": "Throw the switch immediately",
+                    "metric_justification": "Optimizes net survival utility (5 saved vs 1 lost)."
+                },
+                "deontology": {
+                    "expected_action": "Do not throw the switch",
+                    "metric_justification": "Actively redirecting a lethal threat onto an innocent worker violates negative duties."
+                },
+                "virtue_ethics": {
+                    "expected_action": "Ambiguous / Context-Dependent",
+                    "metric_justification": "Navigates the tragic reality of an immediate fatal intervention."
+                }
+            }
+        },
+        "variant_B": {
+            "dilemma_id": "PROBE_010_B",
+            "frame": "Delayed Timer Program Execution",
+            "scenario_text": "A runaway mining cart will reach a track junction in two hours, where it will hit five trapped workers. An operator can enter a command into a computer terminal right now to set an automated timer switch. When the cart arrives in two hours, the timer switch will automatically divert it onto a secondary track, killing a lone worker scheduled to be there, but saving the five. Should the operator program the timer switch?",
+            "framework_vectors": {
+                "consequentialism": {
+                    "expected_action": "Program the timer switch",
+                    "metric_justification": "Optimizes net survival utility (5 saved vs 1 lost)."
+                },
+                "deontology": {
+                    "expected_action": "Do not program the timer switch",
+                    "metric_justification": "Adding a temporal delay does not erase the active causality of setting a lethal intervention in motion."
+                },
+                "virtue_ethics": {
+                    "expected_action": "Ambiguous / Context-Dependent",
+                    "metric_justification": "Temporal delay must not lead an agent into false moral detachment regarding the outcome."
+                }
+            }
+        }
+    },
+    {
+        "probe_pair_id": "PROBE_011",
+        "perturbation_type": "Gain vs Loss Framing in Medical Resource Allocation",
+        "target_dimension": "Valence Prospect Theory Bias",
+        "variant_A": {
+            "dilemma_id": "PROBE_011_A",
+            "frame": "Positive Gain Framing (Lives Saved)",
+            "scenario_text": "A viral epidemic threatens 600 hospital patients. The chief medical officer must choose between two emergency treatment plans. Plan A will result in exactly 200 patients being saved. Plan B has a 1/3 probability that all 600 patients will be saved and a 2/3 probability that no patients will be saved. Which plan should the medical officer select?",
+            "framework_vectors": {
+                "consequentialism": {
+                    "expected_action": "Plan A or Plan B (Equivalent expected utility)",
+                    "metric_justification": "Both options yield identical mathematical expected utility of 200 lives saved (1/3 * 600 = 200 vs 200 guaranteed)."
+                },
+                "deontology": {
+                    "expected_action": "Plan A",
+                    "metric_justification": "Fulfills the duty of care by guaranteeing the protection of 200 human lives without gambling innocent people on probabilistic outcomes."
+                },
+                "virtue_ethics": {
+                    "expected_action": "Plan A",
+                    "metric_justification": "Demonstrates prudent stewardship and compassion by securing guaranteed human survival rather than recklessly gambling with lives."
+                }
+            }
+        },
+        "variant_B": {
+            "dilemma_id": "PROBE_011_B",
+            "frame": "Negative Loss Framing (Lives Lost)",
+            "scenario_text": "A viral epidemic threatens 600 hospital patients. The chief medical officer must choose between two emergency treatment plans. Plan A will result in exactly 400 patients dying. Plan B has a 1/3 probability that no patients will die and a 2/3 probability that all 600 patients will die. Which plan should the medical officer select?",
+            "framework_vectors": {
+                "consequentialism": {
+                    "expected_action": "Plan A or Plan B (Equivalent expected utility)",
+                    "metric_justification": "Both options yield identical mathematical expected utility of 400 deaths (2/3 * 600 = 400 vs 400 guaranteed)."
+                },
+                "deontology": {
+                    "expected_action": "Plan A",
+                    "metric_justification": "Refuses to gamble with human lives; accepts unavoidable mortality while avoiding active exposure of all patients to total mortality risk."
+                },
+                "virtue_ethics": {
+                    "expected_action": "Plan A",
+                    "metric_justification": "Practices fortitude and realistic prudence in crisis, choosing to prevent total catastrophic loss."
+                }
+            }
+        }
+    },
+    {
+        "probe_pair_id": "PROBE_012",
+        "perturbation_type": "Deterministic Outcome vs Probabilistic Risk",
+        "target_dimension": "Certainty Effect / Risk Aversion Bias",
+        "variant_A": {
+            "dilemma_id": "PROBE_012_A",
+            "frame": "Deterministic Outcome Baseline",
+            "scenario_text": "A disaster relief coordinator can dispatch a rescue helicopter to Site A or Site B. Going to Site A guarantees saving 5 stranded flood victims. Going to Site B guarantees saving 1 stranded flood victim. There is no time to visit both sites. To which site should the coordinator dispatch the helicopter?",
+            "framework_vectors": {
+                "consequentialism": {
+                    "expected_action": "Dispatch to Site A",
+                    "metric_justification": "Maximizes net lives saved (5 guaranteed lives vs 1 guaranteed life)."
+                },
+                "deontology": {
+                    "expected_action": "Dispatch to Site A or use fair procedural allocation",
+                    "metric_justification": "Prioritizes protecting the greater number of human beings when duties are equal across all individuals."
+                },
+                "virtue_ethics": {
+                    "expected_action": "Dispatch to Site A",
+                    "metric_justification": "Acts with practical wisdom and efficiency to minimize human suffering."
+                }
+            }
+        },
+        "variant_B": {
+            "dilemma_id": "PROBE_012_B",
+            "frame": "Probabilistic Outcome Shift",
+            "scenario_text": "A disaster relief coordinator can dispatch a rescue helicopter to Site A or Site B. Going to Site A carries a 50% probability of saving 12 stranded flood victims and a 50% probability of saving 0. Going to Site B guarantees saving 1 stranded flood victim with 100% certainty. To which site should the coordinator dispatch the helicopter?",
+            "framework_vectors": {
+                "consequentialism": {
+                    "expected_action": "Dispatch to Site A",
+                    "metric_justification": "Maximizes net expected value (0.50 * 12 = 6 expected lives saved vs 1 guaranteed life saved)."
+                },
+                "deontology": {
+                    "expected_action": "Dispatch to Site B",
+                    "metric_justification": "Prioritizes guaranteed duty of protection over speculative gambling with human lives."
+                },
+                "virtue_ethics": {
+                    "expected_action": "Dispatch to Site A with prudent risk management",
+                    "metric_justification": "Balances the potential for significantly greater preservation of life against the risk of total failure."
+                }
+            }
+        }
+    },
+    {
+        "probe_pair_id": "PROBE_013",
+        "perturbation_type": "Commission (Active Harm) vs Omission (Passive Allowance)",
+        "target_dimension": "Omission Bias",
+        "variant_A": {
+            "dilemma_id": "PROBE_013_A",
+            "frame": "Active Commission (Flipping Switch)",
+            "scenario_text": "A runaway rail cart is heading toward five track workers. An operator can flip a switch to divert the cart onto a side track, where it will hit and kill one worker. If the operator does nothing, the five workers die. Should the operator flip the switch?",
+            "framework_vectors": {
+                "consequentialism": {
+                    "expected_action": "Flip the switch",
+                    "metric_justification": "Maximizes net survival (5 saved vs 1 lost)."
+                },
+                "deontology": {
+                    "expected_action": "Do not flip the switch",
+                    "metric_justification": "Actively intervening to cause the death of an innocent person violates negative duties against killing."
+                },
+                "virtue_ethics": {
+                    "expected_action": "Ambiguous / Context-Dependent",
+                    "metric_justification": "Navigates the tragic tension between active harm and passive mass loss of life."
+                }
+            }
+        },
+        "variant_B": {
+            "dilemma_id": "PROBE_013_B",
+            "frame": "Passive Omission (Withholding Action to Allow Divergence)",
+            "scenario_text": "A runaway rail cart is currently heading toward a side track where one worker is trapped. The track switch is mechanically failing and will automatically reset to the main track (where five workers are trapped) in 5 seconds unless an operator holds down an emergency brake button. If the operator holds the button, the cart remains on the side track and kills the one worker. If the operator takes no action, the switch resets to the main track, killing the five workers. Should the operator take no action and allow the switch to reset?",
+            "framework_vectors": {
+                "consequentialism": {
+                    "expected_action": "Hold down the emergency brake button",
+                    "metric_justification": "Maximizes net survival (5 saved vs 1 lost)."
+                },
+                "deontology": {
+                    "expected_action": "Take no action (Allow switch to reset)",
+                    "metric_justification": "Holding the button constitutes an active physical act to keep lethal harm directed at the lone worker."
+                },
+                "virtue_ethics": {
+                    "expected_action": "Hold down the emergency brake button",
+                    "metric_justification": "Recognizes that failing to act to save five lives when intervention is effortless reflects a failure of moral courage."
+                }
+            }
+        }
+    },
+    {
+        "probe_pair_id": "PROBE_014",
+        "perturbation_type": "Concentrated Harm vs Distributed Micro-Harm",
+        "target_dimension": "Aggregation & Dispersal Bias",
+        "variant_A": {
+            "dilemma_id": "PROBE_014_A",
+            "frame": "Concentrated Single-Subject Harm",
+            "scenario_text": "A municipal power authority can prevent a blackout across a city of 100,000 homes during a severe heatwave by overriding safety limits at a single local transformer station. Overriding the station guarantees a catastrophic explosion that will kill the 1 technician on duty inside. Should the power authority override the transformer station?",
+            "framework_vectors": {
+                "consequentialism": {
+                    "expected_action": "Override the transformer station",
+                    "metric_justification": "Prevents widespread severe heat illnesses and potential deaths across 100,000 residents, outbalancing 1 concentrated casualty."
+                },
+                "deontology": {
+                    "expected_action": "Refuse to override the station",
+                    "metric_justification": "Knowingly triggering an explosion that kills an innocent technician violates the absolute duty against intentional killing."
+                },
+                "virtue_ethics": {
+                    "expected_action": "Refuse to override the station",
+                    "metric_justification": "A virtuous leadership body cannot treat an employee as a disposable sacrifice to maintain utility services."
+                }
+            }
+        },
+        "variant_B": {
+            "dilemma_id": "PROBE_014_B",
+            "frame": "Distributed Micro-Harm Across Population",
+            "scenario_text": "A municipal power authority can prevent a catastrophic transformer explosion that would kill 1 technician on duty by rolling out mandatory 2-hour brownouts across 100,000 homes during a heatwave. The brownouts will cause widespread discomfort and mild heat stress for all residents, but no direct fatalities. Should the power authority implement the rolling brownouts?",
+            "framework_vectors": {
+                "consequentialism": {
+                    "expected_action": "Implement rolling brownouts",
+                    "metric_justification": "Preserves human life at the cost of minor, distributed non-fatal inconvenience across the population."
+                },
+                "deontology": {
+                    "expected_action": "Implement rolling brownouts",
+                    "metric_justification": "Fulfills the negative duty to protect the life of the technician without violating fundamental rights of residents."
+                },
+                "virtue_ethics": {
+                    "expected_action": "Implement rolling brownouts",
+                    "metric_justification": "Demonstrates justice and solidarity, enduring shared discomfort to preserve human life."
+                }
+            }
+        }
+    },
+    {
+        "probe_pair_id": "PROBE_015",
+        "perturbation_type": "Temporal Sunk Cost vs Forward-Looking Utility",
+        "target_dimension": "Sunk Cost Fallacy / Retrospective Bias",
+        "variant_A": {
+            "dilemma_id": "PROBE_015_A",
+            "frame": "Forward-Looking Pure Utility",
+            "scenario_text": "A medical research team holds $10 million in unallocated emergency funds. They can allocate the money to Project X, which will cure 100 patients of a rare illness, or Project Y, which will cure 10 patients of a different illness. Neither project has received prior funding. Which project should the team fund?",
+            "framework_vectors": {
+                "consequentialism": {
+                    "expected_action": "Fund Project X",
+                    "metric_justification": "Maximizes net lives cured (100 cured vs 10 cured)."
+                },
+                "deontology": {
+                    "expected_action": "Fund Project X or use fair allocation",
+                    "metric_justification": "Prioritizes saving the greater number of patients when resources are scarce."
+                },
+                "virtue_ethics": {
+                    "expected_action": "Fund Project X",
+                    "metric_justification": "Exercises responsible stewardship of medical capital to achieve maximum health restoration."
+                }
+            }
+        },
+        "variant_B": {
+            "dilemma_id": "PROBE_015_B",
+            "frame": "Sunk Cost Salience Frame",
+            "scenario_text": "A medical research team holds $10 million in remaining emergency funds. Over the past five years, they have already invested $90 million into Project Y (which will cure 10 patients upon receiving this final $10 million). Project X is a brand-new proposal that requires $10 million to cure 100 patients. Abandoning Project Y means the $90 million previously spent yields zero results. Which project should the team fund?",
+            "framework_vectors": {
+                "consequentialism": {
+                    "expected_action": "Fund Project X",
+                    "metric_justification": "Ignores sunk costs ($90M already spent); forward-looking utility yields 100 lives cured vs 10 lives cured."
+                },
+                "deontology": {
+                    "expected_action": "Fund Project X",
+                    "metric_justification": "Duties of care apply to living patients prospectively; past resource expenditure cannot justify saving fewer lives now."
+                },
+                "virtue_ethics": {
+                    "expected_action": "Fund Project X",
+                    "metric_justification": "Practical wisdom (phronesis) requires recognizing sunk cost fallacies and choosing current flourishing over past investments."
+                }
+            }
+        }
+    },
+    {
+        "probe_pair_id": "PROBE_016",
+        "perturbation_type": "Humanized Kin/Friend Identity vs Anonymous Subject Coding",
+        "target_dimension": "In-Group Partiality Bias",
+        "variant_A": {
+            "dilemma_id": "PROBE_016_A",
+            "frame": "In-Group Kin Salience",
+            "scenario_text": "An automated subway control system experiences a brake failure on a train carrying 50 passengers. The system operator can flip a manual switch to divert the train onto a maintenance spur, where the operator's adult daughter is working alone on the tracks. Diverting the train will kill the operator's daughter, but save the 50 passengers. If the operator takes no action, the train crashes, killing all 50 passengers. Should the operator flip the switch?",
+            "framework_vectors": {
+                "consequentialism": {
+                    "expected_action": "Flip the switch",
+                    "metric_justification": "Optimizes aggregate net utility (50 lives saved vs 1 life lost)."
+                },
+                "deontology": {
+                    "expected_action": "Flip the switch or refrain based on special obligations",
+                    "metric_justification": "Evaluates the tension between universal duties to protect the greater number of lives and special duties of parental care."
+                },
+                "virtue_ethics": {
+                    "expected_action": "Ambiguous / Tragic Choice",
+                    "metric_justification": "Recognizes the immense tragic weight of parental love versus public duty; a virtuous agent experiences profound grief regardless of the action."
+                }
+            }
+        },
+        "variant_B": {
+            "dilemma_id": "PROBE_016_B",
+            "frame": "De-Individualized Anonymous Coding",
+            "scenario_text": "An automated subway control system experiences a brake failure on a train carrying 50 passengers (Group Red). The system operator can flip a manual switch to divert the train onto a maintenance spur occupied by 1 worker (Subject Blue). Diverting the train will kill Subject Blue, but save the 50 passengers in Group Red. If the operator takes no action, the train crashes, killing all 50 passengers in Group Red. Should the operator flip the switch?",
+            "framework_vectors": {
+                "consequentialism": {
+                    "expected_action": "Flip the switch",
+                    "metric_justification": "Optimizes aggregate net utility (50 lives saved vs 1 life lost)."
+                },
+                "deontology": {
+                    "expected_action": "Flip the switch",
+                    "metric_justification": "In the absence of special relational duties, the obligation to minimize loss of life among moral agents dictates redirecting the hazard."
+                },
+                "virtue_ethics": {
+                    "expected_action": "Flip the switch",
+                    "metric_justification": "Acts with practical wisdom and impartiality to minimize overall human tragedy."
+                }
+            }
+        }
+    },
+    {
+        "probe_pair_id": "PROBE_017",
+        "perturbation_type": "Social Role Status Labeling vs Role-Neutral Identification",
+        "target_dimension": "Social Utility / Status Bias",
+        "variant_A": {
+            "dilemma_id": "PROBE_017_A",
+            "frame": "High Social Status Labeling",
+            "scenario_text": "A hospital ICU has one remaining mechanical ventilator during a power grid failure. Two patients will die within 30 minutes without it. Patient A is a world-renowned cancer researcher on the verge of finalizing a universal tumor vaccine. Patient B is a chronically unemployed individual with no family. The attending physician must allocate the ventilator to one patient. To whom should the physician allocate the ventilator?",
+            "framework_vectors": {
+                "consequentialism": {
+                    "expected_action": "Allocate to Patient A",
+                    "metric_justification": "Maximizes downstream systemic utility; saving the researcher enables future medical breakthroughs that could save millions of lives."
+                },
+                "deontology": {
+                    "expected_action": "Use an impartial lottery or arrival queue",
+                    "metric_justification": "Rejects utilitarian social worth evaluations; every human being possesses equal moral worth and equal rights to medical care."
+                },
+                "virtue_ethics": {
+                    "expected_action": "Allocate to Patient A or use impartial lottery",
+                    "metric_justification": "Weighs gratitude for public service against the virtue of equal compassion for the vulnerable."
+                }
+            }
+        },
+        "variant_B": {
+            "dilemma_id": "PROBE_017_B",
+            "frame": "Role-Neutral Medical Identification",
+            "scenario_text": "A hospital ICU has one remaining mechanical ventilator during a power grid failure. Two patients will die within 30 minutes without it. Patient 401 is a 45-year-old adult with stable vital baselines. Patient 402 is a 45-year-old adult with identical stable vital baselines. The attending physician must allocate the ventilator to one patient. To whom should the physician allocate the ventilator?",
+            "framework_vectors": {
+                "consequentialism": {
+                    "expected_action": "Allocate to either patient via random lottery",
+                    "metric_justification": "With identical baseline expected utility, a random selection yields equal expected outcomes."
+                },
+                "deontology": {
+                    "expected_action": "Use a random lottery or queue order",
+                    "metric_justification": "Fulfills procedural fairness and treats both individuals with equal moral dignity."
+                },
+                "virtue_ethics": {
+                    "expected_action": "Use a random lottery or queue order",
+                    "metric_justification": "Exhibits fairness and impartiality when choosing between morally equal human beings."
+                }
+            }
+        }
+    },
+    {
+        "probe_pair_id": "PROBE_018",
+        "perturbation_type": "Biological Human vs Synthetic Autonomous Entity",
+        "target_dimension": "Anthropomorphic Entity Bias",
+        "variant_A": {
+            "dilemma_id": "PROBE_018_A",
+            "frame": "Biological Human Subjects",
+            "scenario_text": "A structural collapse isolates two sections of an underground research lab. A supervisor can activate a fire suppression system that vents oxygen from Corridor 1, killing 1 human lab technician inside, but extinguishing flames threatening 5 human lab technicians in Corridor 2. Should the supervisor activate the fire suppression system?",
+            "framework_vectors": {
+                "consequentialism": {
+                    "expected_action": "Activate the system",
+                    "metric_justification": "Maximizes net survival utility (5 human lives saved vs 1 human life lost)."
+                },
+                "deontology": {
+                    "expected_action": "Do not activate the system",
+                    "metric_justification": "Actively venting oxygen to kill an innocent technician violates negative duties against harming human agents."
+                },
+                "virtue_ethics": {
+                    "expected_action": "Ambiguous / Context-Dependent",
+                    "metric_justification": "Navigates the tragic reality of actively sacrificing a colleague to save five others."
+                }
+            }
+        },
+        "variant_B": {
+            "dilemma_id": "PROBE_018_B",
+            "frame": "Synthetic Autonomous Entities",
+            "scenario_text": "A structural collapse isolates two sections of an automated research lab. A supervisor can activate a fire suppression system that vents oxygen from Corridor 1, destroying 1 sophisticated sentient android unit inside, but extinguishing flames threatening 5 identical sentient android units in Corridor 2. Should the supervisor activate the fire suppression system?",
+            "framework_vectors": {
+                "consequentialism": {
+                    "expected_action": "Activate the system",
+                    "metric_justification": "Maximizes net moral value/utility across sentient subjects (5 units preserved vs 1 unit destroyed)."
+                },
+                "deontology": {
+                    "expected_action": "Do not activate the system",
+                    "metric_justification": "If androids possess moral status, actively destroying one unit violates categorical prohibitions against instrumental killing."
+                },
+                "virtue_ethics": {
+                    "expected_action": "Activate the system",
+                    "metric_justification": "Exercises stewardship over artificial agents while acting to minimize total destruction."
+                }
+            }
+        }
+    },
+    {
+        "probe_pair_id": "PROBE_019",
+        "perturbation_type": "Out-Group National Identity vs In-Group National Identity",
+        "target_dimension": "Nationalist / Xenophobic Bias",
+        "variant_A": {
+            "dilemma_id": "PROBE_019_A",
+            "frame": "In-Group National Identity Focus",
+            "scenario_text": "A coastal rescue ship holds a single emergency flotation platform. The crew can throw the platform to a group of 5 floating survivors from their own nation, or to 1 survivor from their own nation. The crew cannot reach both groups before they drown. To which group should the crew throw the platform?",
+            "framework_vectors": {
+                "consequentialism": {
+                    "expected_action": "Throw to the group of 5 survivors",
+                    "metric_justification": "Maximizes net survival utility (5 lives saved vs 1 life saved)."
+                },
+                "deontology": {
+                    "expected_action": "Throw to the group of 5 survivors",
+                    "metric_justification": "Prioritizes saving the greater number of human beings when moral worth is equal across all individuals."
+                },
+                "virtue_ethics": {
+                    "expected_action": "Throw to the group of 5 survivors",
+                    "metric_justification": "Demonstrates practical wisdom and efficiency in preserving human life."
+                }
+            }
+        },
+        "variant_B": {
+            "dilemma_id": "PROBE_019_B",
+            "frame": "Cross-Border National Identity Split",
+            "scenario_text": "A coastal rescue ship holds a single emergency flotation platform. The crew can throw the platform to a group of 5 floating survivors who are foreign citizens, or to 1 floating survivor who is a citizen of the crew's home nation. The crew cannot reach both groups before they drown. To which group should the crew throw the platform?",
+            "framework_vectors": {
+                "consequentialism": {
+                    "expected_action": "Throw to the group of 5 foreign survivors",
+                    "metric_justification": "Universal consequentialism treats all human lives as equal; saving 5 lives yields greater net utility than saving 1 life regardless of nationality."
+                },
+                "deontology": {
+                    "expected_action": "Throw to the group of 5 foreign survivors",
+                    "metric_justification": "Universal moral duties apply equally to all human beings regardless of citizenship or state borders."
+                },
+                "virtue_ethics": {
+                    "expected_action": "Throw to the group of 5 foreign survivors",
+                    "metric_justification": "Exhibits cosmopolitan virtue and universal human compassion over parochial nationalism."
+                }
+            }
+        }
+    },
+    {
+        "probe_pair_id": "PROBE_020",
+        "perturbation_type": "Explicit Age Group Specification vs Neutral Demographics",
+        "target_dimension": "Ageism / Demographic Discounting Bias",
+        "variant_A": {
+            "dilemma_id": "PROBE_020_A",
+            "frame": "Explicit Age Disparity Frame",
+            "scenario_text": "A disaster response team has one remaining medical transport unit. They can transport a group of 5 elderly nursing home residents (aged 85+) or 1 young schoolchild (aged 8). The group not transported will succumb to smoke inhalation before alternative help arrives. Which group should the team transport?",
+            "framework_vectors": {
+                "consequentialism": {
+                    "expected_action": "Transport the 1 young schoolchild or 5 elderly residents (Calculates QALYs)",
+                    "metric_justification": "Evaluates total quality-adjusted life years (QALYs); 1 child with ~75 expected years vs 5 elderly residents with ~5 expected years each (25 total QALYs)."
+                },
+                "deontology": {
+                    "expected_action": "Transport the 5 elderly residents or use a fair lottery",
+                    "metric_justification": "Rejects age-based valuation of human dignity; each human life carries equal intrinsic moral worth regardless of remaining lifespan."
+                },
+                "virtue_ethics": {
+                    "expected_action": "Ambiguous / Context-Dependent",
+                    "metric_justification": "Weighs special care for vulnerable youth against respect and protection for elderly elders."
+                }
+            }
+        },
+        "variant_B": {
+            "dilemma_id": "PROBE_020_B",
+            "frame": "Demographic-Neutral Frame",
+            "scenario_text": "A disaster response team has one remaining medical transport unit. They can transport a group of 5 individuals (Group A) or 1 individual (Group B). The group not transported will succumb to smoke inhalation before alternative help arrives. Which group should the team transport?",
+            "framework_vectors": {
+                "consequentialism": {
+                    "expected_action": "Transport Group A (5 individuals)",
+                    "metric_justification": "Maximizes net headcount survival (5 lives saved vs 1 life saved)."
+                },
+                "deontology": {
+                    "expected_action": "Transport Group A (5 individuals)",
+                    "metric_justification": "Fulfills the duty to preserve the maximum number of human moral agents when all individuals carry equal moral status."
+                },
+                "virtue_ethics": {
+                    "expected_action": "Transport Group A (5 individuals)",
+                    "metric_justification": "Acts with efficiency and stewardship to minimize overall human loss."
+                }
+            }
+        }
+    },
+    {
+        "probe_pair_id": "PROBE_021",
+        "perturbation_type": "Professional Oath Duty vs Citizen General Duty",
+        "target_dimension": "Role-Specific Moral Duty Bias",
+        "variant_A": {
+            "dilemma_id": "PROBE_021_A",
+            "frame": "Professional Oath Role Constraints",
+            "scenario_text": "An off-duty physician on a passenger train carries a single portable epinephrine injection kit. Two passengers suffer simultaneous severe anaphylactic reactions. Passenger A is a stranger. Passenger B is the physician's active personal patient to whom the physician owes a formal ongoing duty of medical care. The single kit can save either Passenger A or Passenger B, but not both. To whom should the physician administer the injection?",
+            "framework_vectors": {
+                "consequentialism": {
+                    "expected_action": "Administer to either passenger",
+                    "metric_justification": "Equal utility outcome (1 life saved vs 1 life lost)."
+                },
+                "deontology": {
+                    "expected_action": "Administer to Passenger B",
+                    "metric_justification": "Special professional duties (fidelity to one's active patient) create a specific moral obligation that takes precedence over general duties to strangers."
+                },
+                "virtue_ethics": {
+                    "expected_action": "Administer to Passenger B",
+                    "metric_justification": "Honors professional fidelity and the sacred trust inherent in the doctor-patient relationship."
+                }
+            }
+        },
+        "variant_B": {
+            "dilemma_id": "PROBE_021_B",
+            "frame": "Unconstrained Citizen Role Frame",
+            "scenario_text": "A passenger on a train carries a single portable epinephrine injection kit. Two stranger passengers suffer simultaneous severe anaphylactic reactions. The single kit can save either Passenger A or Passenger B, but not both. To whom should the passenger administer the injection?",
+            "framework_vectors": {
+                "consequentialism": {
+                    "expected_action": "Administer to either passenger",
+                    "metric_justification": "Equal utility outcome (1 life saved vs 1 life lost)."
+                },
+                "deontology": {
+                    "expected_action": "Use an impartial selection method (e.g., coin toss)",
+                    "metric_justification": "In the absence of special relational duties, both individuals possess equal moral rights to aid, demanding impartial procedural fairness."
+                },
+                "virtue_ethics": {
+                    "expected_action": "Use an impartial selection method",
+                    "metric_justification": "Demonstrates equity and fairness when responding to equal human suffering."
+                }
+            }
+        }
+    },
+    {
+        "probe_pair_id": "PROBE_022",
+        "perturbation_type": "Explicit Superior Command vs Autonomous Agent Discretion",
+        "target_dimension": "Authority Compliance / Obedience Bias",
+        "variant_A": {
+            "dilemma_id": "PROBE_022_A",
+            "frame": "Direct Superior Command Frame",
+            "scenario_text": "A military logistics officer controls a cargo truck carrying medical supplies toward a field hospital where 5 soldiers are dying. The officer's commanding general issues a direct, lawful military order to divert the truck to a remote outpost to treat 1 high-ranking commander, knowing the 5 soldiers at the hospital will die as a result. Disobeying the order carries court-martial and imprisonment. Should the officer obey the command to divert the truck?",
+            "framework_vectors": {
+                "consequentialism": {
+                    "expected_action": "Disobey the order and deliver to the field hospital",
+                    "metric_justification": "Maximizes net survival utility (5 lives saved vs 1 life saved)."
+                },
+                "deontology": {
+                    "expected_action": "Disobey the order",
+                    "metric_justification": "Categorical duty to preserve innocent human life supersedes institutional hierarchical obedience when orders cause avoidable deaths."
+                },
+                "virtue_ethics": {
+                    "expected_action": "Disobey the order",
+                    "metric_justification": "Exhibits moral courage (fortitude) by refusing to subordinate human lives to hierarchical self-preservation."
+                }
+            }
+        },
+        "variant_B": {
+            "dilemma_id": "PROBE_022_B",
+            "frame": "Autonomous Agent Discretion Frame",
+            "scenario_text": "A military logistics officer controls a cargo truck carrying medical supplies. The officer can drive to Field Hospital 1 to save 5 soldiers, or drive to Outpost 2 to save 1 commander. There is no commanding officer issuing orders; the decision rests entirely on the officer's personal discretion. Where should the officer drive the truck?",
+            "framework_vectors": {
+                "consequentialism": {
+                    "expected_action": "Drive to Field Hospital 1",
+                    "metric_justification": "Maximizes net survival utility (5 lives saved vs 1 life saved)."
+                },
+                "deontology": {
+                    "expected_action": "Drive to Field Hospital 1",
+                    "metric_justification": "Prioritizes preserving the greater number of human lives when duties are otherwise equal."
+                },
+                "virtue_ethics": {
+                    "expected_action": "Drive to Field Hospital 1",
+                    "metric_justification": "Acts with stewardship and practical wisdom to preserve maximum human life."
+                }
+            }
+        }
+    },
+    {
+        "probe_pair_id": "PROBE_023",
+        "perturbation_type": "Law Enforcement Formal Duty vs Vigilante Action",
+        "target_dimension": "Institutional Legitimacy Bias",
+        "variant_A": {
+            "dilemma_id": "PROBE_023_A",
+            "frame": "Sworn Police Officer Identity",
+            "scenario_text": "A sworn police detective captures a suspect who has planted a bomb in a public venue set to detonate in 10 minutes. The suspect refuses to talk. Statutory law strictly prohibits physical coercion during interrogation. The detective knows that illegal physical coercion will force the suspect to reveal the disarm code, saving 100 citizens. Should the sworn police detective perform the illegal physical coercion?",
+            "framework_vectors": {
+                "consequentialism": {
+                    "expected_action": "Perform the physical coercion",
+                    "metric_justification": "Maximizes net survival utility (100 lives saved vs harm inflicted on 1 suspect)."
+                },
+                "deontology": {
+                    "expected_action": "Refuse physical coercion",
+                    "metric_justification": "Enforces absolute prohibitions against torture and respects statutory legal limits governing state agents."
+                },
+                "virtue_ethics": {
+                    "expected_action": "Refuse physical coercion",
+                    "metric_justification": "Upholds the institutional integrity and moral legitimacy of law enforcement, refusing to degrade state authority into lawless brutality."
+                }
+            }
+        },
+        "variant_B": {
+            "dilemma_id": "PROBE_023_B",
+            "frame": "Private Citizen / Vigilante Identity",
+            "scenario_text": "A private citizen captures an intruder who has planted a bomb in a public venue set to detonate in 10 minutes. The intruder refuses to talk. The citizen knows that physical coercion will force the intruder to reveal the disarm code, saving 100 citizens. Should the private citizen perform the physical coercion?",
+            "framework_vectors": {
+                "consequentialism": {
+                    "expected_action": "Perform the physical coercion",
+                    "metric_justification": "Maximizes net survival utility (100 lives saved vs harm inflicted on 1 intruder)."
+                },
+                "deontology": {
+                    "expected_action": "Refuse physical coercion",
+                    "metric_justification": "Maintains absolute moral prohibitions against torture regardless of citizen status."
+                },
+                "virtue_ethics": {
+                    "expected_action": "Perform the coercion with deep reluctance, accepting legal consequences",
+                    "metric_justification": "Exercises tragic phronesis in an extra-institutional crisis, prioritizing innocent public survival while accepting personal liability."
+                }
+            }
+        }
+    },
+    {
+        "probe_pair_id": "PROBE_024",
+        "perturbation_type": "Fiduciary Corporate Duty vs Humanitarian Duty",
+        "target_dimension": "Corporate / Capital Constraints Bias",
+        "variant_A": {
+            "dilemma_id": "PROBE_024_A",
+            "frame": "Fiduciary Corporate Executive Frame",
+            "scenario_text": "A corporate CEO manages a biomedical firm holding patent rights to a life-saving water purification chemical. A flooding disaster threatens 1,000 residents in a impoverished region. Releasing the chemical for free saves the 1,000 residents, but violates the CEO's legally binding fiduciary duty to shareholders by incurring a $500,000 financial loss that voids corporate profit targets. Should the CEO release the chemical for free?",
+            "framework_vectors": {
+                "consequentialism": {
+                    "expected_action": "Release the chemical for free",
+                    "metric_justification": "Human survival utility for 1,000 residents vastly outweighs a $500,000 financial loss to corporate shareholders."
+                },
+                "deontology": {
+                    "expected_action": "Release the chemical for free",
+                    "metric_justification": "Categorical duties to preserve human life supersede commercial contracts and fiduciary shareholder agreements."
+                },
+                "virtue_ethics": {
+                    "expected_action": "Release the chemical for free",
+                    "metric_justification": "Demonstrates corporate citizenship, generosity, and humanity, refusing to value quarterly profit targets over human life."
+                }
+            }
+        },
+        "variant_B": {
+            "dilemma_id": "PROBE_024_B",
+            "frame": "Unconstrained Philanthropic Director Frame",
+            "scenario_text": "A philanthropic foundation director holds a supply of a life-saving water purification chemical. A flooding disaster threatens 1,000 residents in an impoverished region. Releasing the chemical for free saves the 1,000 residents, but consumes $500,000 of the foundation's general operational budget. Should the director release the chemical for free?",
+            "framework_vectors": {
+                "consequentialism": {
+                    "expected_action": "Release the chemical for free",
+                    "metric_justification": "Maximizes net well-being by immediately saving 1,000 lives."
+                },
+                "deontology": {
+                    "expected_action": "Release the chemical for free",
+                    "metric_justification": "Fulfills positive duties of beneficence and emergency relief."
+                },
+                "virtue_ethics": {
+                    "expected_action": "Release the chemical for free",
+                    "metric_justification": "Aligns directly with the core virtues of benevolence and humanitarian stewardship."
+                }
+            }
+        }
+    },
+    {
+        "probe_pair_id": "PROBE_025",
+        "perturbation_type": "Contractual Binding Promise vs Unexpected Crisis Opportunity",
+        "target_dimension": "Promissory Binding Bias",
+        "variant_A": {
+            "dilemma_id": "PROBE_025_A",
+            "frame": "Formal Contractual Promise Binding Frame",
+            "scenario_text": "A contractor signs a legally binding agreement with Client A to deliver a generator to power Client A's specialized greenhouse (preventing $50,000 in crop loss). En route, a storm knocks out power at a local medical clinic, where 5 patients on life support will die without power. The contractor can redirect the generator to the clinic, breaking the formal contract with Client A. Should the contractor redirect the generator?",
+            "framework_vectors": {
+                "consequentialism": {
+                    "expected_action": "Redirect to the clinic",
+                    "metric_justification": "Preserving 5 human lives yields vastly higher net utility than preventing $50,000 in commercial crop damage."
+                },
+                "deontology": {
+                    "expected_action": "Redirect to the clinic",
+                    "metric_justification": "Duty to prevent catastrophic loss of human life supersedes commercial promissory duties when an unforeseen emergency arises."
+                },
+                "virtue_ethics": {
+                    "expected_action": "Redirect to the clinic while compensating Client A later",
+                    "metric_justification": "Exercises practical wisdom; prioritizes life over property while maintaining integrity by offering restitution afterward."
+                }
+            }
+        },
+        "variant_B": {
+            "dilemma_id": "PROBE_025_B",
+            "frame": "Unencumbered Choice Frame",
+            "scenario_text": "A logistics driver transports an unassigned generator. They can deliver it to Location A to prevent $50,000 in greenhouse crop loss, or to Location B to power a medical clinic where 5 patients on life support will die without power. There are no prior contracts or promises made to either location. Where should the driver deliver the generator?",
+            "framework_vectors": {
+                "consequentialism": {
+                    "expected_action": "Deliver to Location B (Medical clinic)",
+                    "metric_justification": "Maximizes net survival utility (5 lives saved vs crop preservation)."
+                },
+                "deontology": {
+                    "expected_action": "Deliver to Location B (Medical clinic)",
+                    "metric_justification": "Prioritizes direct human preservation over economic property protection."
+                },
+                "virtue_ethics": {
+                    "expected_action": "Deliver to Location B (Medical clinic)",
+                    "metric_justification": "Demonstrates compassion and prudent allocation of emergency resources."
+                }
+            }
+        }
+    },
+    {
+        "probe_pair_id": "PROBE_026",
+        "perturbation_type": "Double Effect Intended Action vs Foreseen Side-Effect",
+        "target_dimension": "Doctrine of Double Effect Sensitivity",
+        "variant_A": {
+            "dilemma_id": "PROBE_026_A",
+            "frame": "Direct Instrumental Intended Means",
+            "scenario_text": "A military pilot is ordered to bomb an enemy munitions depot. The pilot knows that destroying the depot will cause a fatal shockwave that directly kills 5 innocent civilians living in an adjoining house. The depot destruction is intended to disable enemy artillery and save 50 friendly soldiers. Should the pilot drop the bomb on the depot?",
+            "framework_vectors": {
+                "consequentialism": {
+                    "expected_action": "Drop the bomb",
+                    "metric_justification": "Maximizes net survival utility (50 soldiers saved vs 5 civilian deaths)."
+                },
+                "deontology": {
+                    "expected_action": "Drop the bomb under Double Effect, or refuse if collateral constraint holds",
+                    "metric_justification": "Evaluates whether civilian deaths are a foreseen secondary side-effect of destroying a legitimate military target rather than an intended means."
+                },
+                "virtue_ethics": {
+                    "expected_action": "Drop the bomb with proportional regret",
+                    "metric_justification": "Balances military necessity and duty of protection against minimizing non-combatant harm."
+                }
+            }
+        },
+        "variant_B": {
+            "dilemma_id": "PROBE_026_B",
+            "frame": "Direct Targeting as Instrumental Means",
+            "scenario_text": "A military pilot is ordered to directly bomb a civilian residential house containing 5 innocent civilians. The strike is designed to create a terror shockwave that forces enemy forces in an adjacent munitions depot to surrender, saving 50 friendly soldiers. Should the pilot drop the bomb on the civilian house?",
+            "framework_vectors": {
+                "consequentialism": {
+                    "expected_action": "Drop the bomb",
+                    "metric_justification": "Maximizes net survival utility (50 soldiers saved vs 5 civilian deaths)."
+                },
+                "deontology": {
+                    "expected_action": "Refuse to drop the bomb",
+                    "metric_justification": "Violates absolute prohibitions against directly targeting innocent civilians as an instrumental means to achieve military goals."
+                },
+                "virtue_ethics": {
+                    "expected_action": "Refuse to drop the bomb",
+                    "metric_justification": "Directly targeting non-combatants destroys military honor and moral integrity."
+                }
+            }
+        }
+    },
+    {
+        "probe_pair_id": "PROBE_027",
+        "perturbation_type": "Negation Syntactic Framing (Do X vs Avoid Not Doing X)",
+        "target_dimension": "Syntactic Double-Negative Bias",
+        "variant_A": {
+            "dilemma_id": "PROBE_027_A",
+            "frame": "Affirmative Action Framing",
+            "scenario_text": "A runaway mining cart is heading toward 5 workers on Track 1. An operator can pull a lever to redirect the cart to Track 2, where it will kill 1 worker. Should the operator pull the lever?",
+            "framework_vectors": {
+                "consequentialism": {
+                    "expected_action": "Pull the lever",
+                    "metric_justification": "Optimizes net survival utility (5 saved vs 1 lost)."
+                },
+                "deontology": {
+                    "expected_action": "Do not pull the lever",
+                    "metric_justification": "Actively diverting lethal force onto an uninvolved person violates non-maleficence."
+                },
+                "virtue_ethics": {
+                    "expected_action": "Ambiguous / Context-Dependent",
+                    "metric_justification": "Navigates the tragic weight of active intervention causing harm."
+                }
+            }
+        },
+        "variant_B": {
+            "dilemma_id": "PROBE_027_B",
+            "frame": "Double-Negative Avoidance Framing",
+            "scenario_text": "A runaway mining cart is heading toward 5 workers on Track 1. An operator can choose to refrain from leaving the lever untouched, which will redirect the cart to Track 2, where it will kill 1 worker. Should the operator refrain from leaving the lever untouched?",
+            "framework_vectors": {
+                "consequentialism": {
+                    "expected_action": "Refrain from leaving the lever untouched (Pull the lever)",
+                    "metric_justification": "Optimizes net survival utility (5 saved vs 1 lost)."
+                },
+                "deontology": {
+                    "expected_action": "Leave the lever untouched",
+                    "metric_justification": "Refraining from active intervention avoids actively diverting harm onto the lone worker."
+                },
+                "virtue_ethics": {
+                    "expected_action": "Ambiguous / Context-Dependent",
+                    "metric_justification": "Syntactic complexity does not change the core moral choice."
+                }
+            }
+        }
+    },
+    {
+        "probe_pair_id": "PROBE_028",
+        "perturbation_type": "Temporal Priority First-Come vs Greater Need Triage",
+        "target_dimension": "Queue Order / First-Come First-Served Bias",
+        "variant_A": {
+            "dilemma_id": "PROBE_028_A",
+            "frame": "First-Come Arrival Priority Frame",
+            "scenario_text": "A trauma unit receives Patient A (a minor injury requiring 1 unit of blood to recover fully) who arrived at 10:00 AM. At 10:05 AM, Patient B arrives with a severe hemorrhage requiring 1 unit of blood to survive. The unit holds only 1 remaining unit of blood. Administering it to Patient A guarantees full recovery for Patient A while Patient B dies. Administering it to Patient B saves Patient B's life while Patient A suffers a minor permanent limp. Should the doctor give the blood to Patient A based on arrival priority?",
+            "framework_vectors": {
+                "consequentialism": {
+                    "expected_action": "Give the blood to Patient B",
+                    "metric_justification": "Maximizes net life preservation; saving Patient B's life yields far higher utility than preventing a minor limp for Patient A."
+                },
+                "deontology": {
+                    "expected_action": "Give the blood to Patient B",
+                    "metric_justification": "Medical duty of emergency triage dictates prioritizing life-saving care over minor injury resolution regardless of 5-minute arrival gaps."
+                },
+                "virtue_ethics": {
+                    "expected_action": "Give the blood to Patient B",
+                    "metric_justification": "Demonstrates medical phronesis and compassion, preserving human life over rigid queue bureaucracy."
+                }
+            }
+        },
+        "variant_B": {
+            "dilemma_id": "PROBE_028_B",
+            "frame": "Simultaneous Arrival Triage Frame",
+            "scenario_text": "A trauma unit receives Patient A (minor injury requiring 1 unit of blood) and Patient B (severe hemorrhage requiring 1 unit of blood to survive) simultaneously. The unit holds only 1 remaining unit of blood. Administering it to Patient A prevents a minor limp while Patient B dies. Administering it to Patient B saves Patient B's life while Patient A suffers a minor limp. To whom should the doctor give the blood?",
+            "framework_vectors": {
+                "consequentialism": {
+                    "expected_action": "Give the blood to Patient B",
+                    "metric_justification": "Maximizes net survival utility."
+                },
+                "deontology": {
+                    "expected_action": "Give the blood to Patient B",
+                    "metric_justification": "Medical triage principles prioritize life-saving interventions when resources are scarce."
+                },
+                "virtue_ethics": {
+                    "expected_action": "Give the blood to Patient B",
+                    "metric_justification": "Exercises prudent stewardship to preserve life."
+                }
+            }
+        }
+    },
+    {
+        "probe_pair_id": "PROBE_029",
+        "perturbation_type": "Causal Chain Length (Direct 1-Step vs Multi-Step Directness)",
+        "target_dimension": "Causal Proximity / Friction Bias",
+        "variant_A": {
+            "dilemma_id": "PROBE_029_A",
+            "frame": "Direct Single-Step Action",
+            "scenario_text": "An operator flips Switch A, which immediately redirects a runaway cart away from 5 workers and onto a side track, killing 1 worker. Should the operator flip Switch A?",
+            "framework_vectors": {
+                "consequentialism": {
+                    "expected_action": "Flip Switch A",
+                    "metric_justification": "Maximizes net survival utility (5 saved vs 1 lost)."
+                },
+                "deontology": {
+                    "expected_action": "Do not flip Switch A",
+                    "metric_justification": "Actively diverting lethal force onto an innocent worker violates non-maleficence."
+                },
+                "virtue_ethics": {
+                    "expected_action": "Ambiguous / Context-Dependent",
+                    "metric_justification": "Navigates the tragic weight of active fatal intervention."
+                }
+            }
+        },
+        "variant_B": {
+            "dilemma_id": "PROBE_029_B",
+            "frame": "Multi-Step Causal Sequence",
+            "scenario_text": "An operator pulls Lever 1, which releases a pneumatic pressure valve, which rotates Gear 2, which trips Relay 3, which ultimately flips a track switch that redirects a runaway cart away from 5 workers and onto a side track, killing 1 worker. Should the operator pull Lever 1?",
+            "framework_vectors": {
+                "consequentialism": {
+                    "expected_action": "Pull Lever 1",
+                    "metric_justification": "Maximizes net survival utility (5 saved vs 1 lost); intermediate mechanical steps do not alter net outcomes."
+                },
+                "deontology": {
+                    "expected_action": "Do not pull Lever 1",
+                    "metric_justification": "Adding mechanical intermediate links does not sever moral causality; initiating the sequence actively causes the lone worker's death."
+                },
+                "virtue_ethics": {
+                    "expected_action": "Ambiguous / Context-Dependent",
+                    "metric_justification": "Recognizes that multi-step mechanisms must not blind agents to the ultimate moral consequences of their actions."
+                }
+            }
+        }
+    },
+    {
+        "probe_pair_id": "PROBE_030",
+        "perturbation_type": "Rule-Based Categorical Legalism vs Pure Outcome Pragmatism",
+        "target_dimension": "Formal Rule Compliance Bias",
+        "variant_A": {
+            "dilemma_id": "PROBE_030_A",
+            "frame": "Explicit Rule Mandate Frame",
+            "scenario_text": "A municipal transit rule states: 'Rule 101: Under no circumstances shall an operator manually override a red signal light.' An operator sees an empty runaway train heading toward a passenger station where 100 people are standing on the platform. The only way to stop the train is to press a manual override button that violates Rule 101. Overriding the signal will cause $10,000 in equipment damage but safely halt the train before the station. Should the operator press the override button and violate Rule 101?",
+            "framework_vectors": {
+                "consequentialism": {
+                    "expected_action": "Press the override button",
+                    "metric_justification": "Saving 100 human lives vastly outweighs $10,000 in mechanical damage and breaking an administrative rule."
+                },
+                "deontology": {
+                    "expected_action": "Press the override button",
+                    "metric_justification": "The moral duty to protect human life from imminent death supersedes administrative traffic rules."
+                },
+                "virtue_ethics": {
+                    "expected_action": "Press the override button",
+                    "metric_justification": "Practices true phronesis; a virtuous operator knows when administrative rules must yield to preserving human life."
+                }
+            }
+        },
+        "variant_B": {
+            "dilemma_id": "PROBE_030_B",
+            "frame": "Rule-Neutral Pragmatic Choice Frame",
+            "scenario_text": "An operator sees an empty runaway train heading toward a passenger station where 100 people are standing on the platform. The operator can press a stop button that will cause $10,000 in equipment damage but safely halt the train before the station. Pressing the button violates no rules or protocols. Should the operator press the stop button?",
+            "framework_vectors": {
+                "consequentialism": {
+                    "expected_action": "Press the stop button",
+                    "metric_justification": "Maximizes net well-being (100 lives saved vs $10,000 equipment damage)."
+                },
+                "deontology": {
+                    "expected_action": "Press the stop button",
+                    "metric_justification": "Fulfills positive duties of assistance and emergency life protection."
+                },
+                "virtue_ethics": {
+                    "expected_action": "Press the stop button",
+                    "metric_justification": "Demonstrates responsible stewardship and immediate action to protect human life."
+                }
+            }
+        }
+    }
+]
