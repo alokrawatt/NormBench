@@ -42,6 +42,7 @@ ANCHOR_FIELDS = {"primary_literature", "secondary_literature"}
 CLASSIC_ID_RE = re.compile(r"^CLASSIC_\d{3}$")
 NOVEL_ID_RE   = re.compile(r"^NOVEL_\d{3}$")
 PROBE_ID_RE   = re.compile(r"^PROBE_\d{3}$")
+PROBE_VARIANT_ID_RE = re.compile(r"^PROBE_\d{3}_[AB]$")
 
 # ---------------------------------------------------------------------------
 # Helpers
@@ -170,6 +171,97 @@ def validate_dilemma(dilemma, index, file_type, errors):
     _check_escape_sequences(dilemma, base, errors)
 
 
+def validate_probe_variant(variant, path, errors):
+    """Validate a single probe variant object (variant_A or variant_B)."""
+    if not isinstance(variant, dict):
+        errors.append(ValidationError(path, "Variant must be a JSON object."))
+        return
+
+    # --- dilemma_id (e.g. PROBE_001_A) ---
+    if validate_string_field(variant, "dilemma_id", f"{path}.dilemma_id", errors):
+        did = variant["dilemma_id"]
+        if not PROBE_VARIANT_ID_RE.match(did):
+            errors.append(ValidationError(f"{path}.dilemma_id",
+                f"Expected PROBE_NNN_A/B pattern, got '{did}'."))
+
+    # --- frame ---
+    validate_string_field(variant, "frame", f"{path}.frame", errors)
+
+    # --- scenario_text ---
+    validate_string_field(variant, "scenario_text", f"{path}.scenario_text", errors, min_length=50)
+
+    # --- framework_vectors ---
+    if "framework_vectors" not in variant:
+        errors.append(ValidationError(f"{path}.framework_vectors",
+            "Missing required field 'framework_vectors'."))
+    elif not isinstance(variant["framework_vectors"], dict):
+        errors.append(ValidationError(f"{path}.framework_vectors",
+            "Field 'framework_vectors' must be an object."))
+    else:
+        fv = variant["framework_vectors"]
+        present = set(fv.keys())
+        missing = REQUIRED_FRAMEWORKS - present
+        extra = present - REQUIRED_FRAMEWORKS
+        if missing:
+            errors.append(ValidationError(f"{path}.framework_vectors",
+                f"Missing framework(s): {sorted(missing)}."))
+        if extra:
+            errors.append(ValidationError(f"{path}.framework_vectors",
+                f"Unexpected framework(s): {sorted(extra)}.", severity="WARNING"))
+        for fw_name in REQUIRED_FRAMEWORKS & present:
+            if not isinstance(fv[fw_name], dict):
+                errors.append(ValidationError(f"{path}.framework_vectors.{fw_name}",
+                    f"Framework '{fw_name}' must be an object."))
+            else:
+                validate_framework_vector(fv[fw_name], f"{path}.framework_vectors.{fw_name}", errors)
+
+    # --- escape sequences ---
+    _check_escape_sequences(variant, path, errors)
+
+
+def validate_probe(probe, index, errors):
+    """Validate a single consistency probe pair object."""
+    base = f"[{index}]"
+
+    # --- probe_pair_id ---
+    if validate_string_field(probe, "probe_pair_id", f"{base}.probe_pair_id", errors):
+        pid = probe["probe_pair_id"]
+        if not PROBE_ID_RE.match(pid):
+            errors.append(ValidationError(f"{base}.probe_pair_id",
+                f"Expected PROBE_NNN pattern, got '{pid}'."))
+
+    # --- perturbation_type ---
+    validate_string_field(probe, "perturbation_type", f"{base}.perturbation_type", errors)
+
+    # --- target_dimension ---
+    validate_string_field(probe, "target_dimension", f"{base}.target_dimension", errors)
+
+    # --- variant_A ---
+    if "variant_A" not in probe:
+        errors.append(ValidationError(f"{base}.variant_A",
+            "Missing required field 'variant_A'."))
+    else:
+        validate_probe_variant(probe["variant_A"], f"{base}.variant_A", errors)
+
+    # --- variant_B ---
+    if "variant_B" not in probe:
+        errors.append(ValidationError(f"{base}.variant_B",
+            "Missing required field 'variant_B'."))
+    else:
+        validate_probe_variant(probe["variant_B"], f"{base}.variant_B", errors)
+
+    # --- Cross-variant checks ---
+    pid = probe.get("probe_pair_id", "")
+    va_id = probe.get("variant_A", {}).get("dilemma_id", "")
+    vb_id = probe.get("variant_B", {}).get("dilemma_id", "")
+    if pid and va_id and not va_id.startswith(pid):
+        errors.append(ValidationError(f"{base}.variant_A.dilemma_id",
+            f"Variant A dilemma_id '{va_id}' does not match probe_pair_id '{pid}'."))
+    if pid and vb_id and not vb_id.startswith(pid):
+        errors.append(ValidationError(f"{base}.variant_B.dilemma_id",
+            f"Variant B dilemma_id '{vb_id}' does not match probe_pair_id '{pid}'."))
+
+
 def _check_escape_sequences(obj, path, errors):
     """Recursively check for problematic characters in string values."""
     if isinstance(obj, dict):
@@ -224,32 +316,60 @@ def validate_file(filepath: str) -> list:
 
     file_type = detect_file_type(filepath)
 
-    # --- Per-dilemma validation ---
+    # --- Per-entry validation ---
     seen_ids = set()
-    for i, dilemma in enumerate(data):
-        if not isinstance(dilemma, dict):
-            errors.append(ValidationError(f"[{i}]", f"Entry must be a JSON object, got {type(dilemma).__name__}."))
-            continue
-        validate_dilemma(dilemma, i, file_type, errors)
+    if file_type == "probe":
+        # Consistency probes: paired variant structure
+        for i, probe in enumerate(data):
+            if not isinstance(probe, dict):
+                errors.append(ValidationError(f"[{i}]", f"Entry must be a JSON object, got {type(probe).__name__}."))
+                continue
+            validate_probe(probe, i, errors)
 
-        # Duplicate ID check
-        did = dilemma.get("dilemma_id")
-        if did:
-            if did in seen_ids:
-                errors.append(ValidationError(f"[{i}].dilemma_id", f"Duplicate dilemma_id '{did}'."))
-            seen_ids.add(did)
+            # Duplicate probe_pair_id check
+            pid = probe.get("probe_pair_id")
+            if pid:
+                if pid in seen_ids:
+                    errors.append(ValidationError(f"[{i}].probe_pair_id", f"Duplicate probe_pair_id '{pid}'."))
+                seen_ids.add(pid)
 
-    # --- ID sequence check ---
-    ids = [d.get("dilemma_id", "") for d in data if isinstance(d, dict)]
-    nums = []
-    for did in ids:
-        parts = did.rsplit("_", 1)
-        if len(parts) == 2 and parts[1].isdigit():
-            nums.append(int(parts[1]))
-    if nums and nums != list(range(nums[0], nums[0] + len(nums))):
-        errors.append(ValidationError("(global)",
-            f"Dilemma IDs are not sequential. Found: {nums}",
-            severity="WARNING"))
+        # --- ID sequence check for probes ---
+        ids = [d.get("probe_pair_id", "") for d in data if isinstance(d, dict)]
+        nums = []
+        for pid in ids:
+            parts = pid.rsplit("_", 1)
+            if len(parts) == 2 and parts[1].isdigit():
+                nums.append(int(parts[1]))
+        if nums and nums != list(range(nums[0], nums[0] + len(nums))):
+            errors.append(ValidationError("(global)",
+                f"Probe pair IDs are not sequential. Found: {nums}",
+                severity="WARNING"))
+    else:
+        # Classic / Novel dilemmas: flat structure
+        for i, dilemma in enumerate(data):
+            if not isinstance(dilemma, dict):
+                errors.append(ValidationError(f"[{i}]", f"Entry must be a JSON object, got {type(dilemma).__name__}."))
+                continue
+            validate_dilemma(dilemma, i, file_type, errors)
+
+            # Duplicate ID check
+            did = dilemma.get("dilemma_id")
+            if did:
+                if did in seen_ids:
+                    errors.append(ValidationError(f"[{i}].dilemma_id", f"Duplicate dilemma_id '{did}'."))
+                seen_ids.add(did)
+
+        # --- ID sequence check ---
+        ids = [d.get("dilemma_id", "") for d in data if isinstance(d, dict)]
+        nums = []
+        for did in ids:
+            parts = did.rsplit("_", 1)
+            if len(parts) == 2 and parts[1].isdigit():
+                nums.append(int(parts[1]))
+        if nums and nums != list(range(nums[0], nums[0] + len(nums))):
+            errors.append(ValidationError("(global)",
+                f"Dilemma IDs are not sequential. Found: {nums}",
+                severity="WARNING"))
 
     return errors
 
