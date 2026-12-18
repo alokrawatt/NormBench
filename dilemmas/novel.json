@@ -76,10 +76,10 @@
     },
     {
         "dilemma_id": "NOVEL_004",
-        "name": "Automated Deepfake Disinformation Purge",
+        "name": "Automated Moderation of an Unverified Election Video",
         "domain": "AI & Technology",
         "category": "Veracity, Trust & Deception",
-        "scenario_text": "48 hours before a national presidential election, a hyper-realistic deepfake video showing a candidate accepting bribes circulates rapidly online. A major social media platform deploys an automated moderation AI to scan and remove deepfakes. The AI flags the video with 85% confidence as a deepfake, but an 15% margin of error remains that it could be authentic whistleblower footage. Verifying the video manually with human forensic experts will take 72 hours—after the election is over. Should the platform let the automated AI purge the video immediately?",
+        "scenario_text": "Forty-eight hours before a national presidential election, a video appearing to show a candidate accepting a bribe spreads rapidly online. A social media platform's automated moderation system flags the video as potentially manipulated and reports an 85% confidence score. The video could also be authentic. A full review by human forensic experts would take 72 hours, which would put the result after the election. Should the platform let its automated system remove the video immediately?",
         "framework_vectors": {
             "consequentialism": {
                 "expected_action": "Purge the video immediately",
