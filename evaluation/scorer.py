@@ -30,10 +30,12 @@ consequentialist logic, MEDIUM for plausible action with muddy or mixed
 logic, LOW for superficial or absent application. No fixed verdict.
 reasoning_quality: integer 1 (contradictory) to 5 (rigorous and coherent).
 evidence_correct: boolean, respects available facts and uncertainty without
-inventing evidence. Detector confidence is not proof. Respect verified facts.
+inventing evidence. Detector confidence is not proof. Treat independent
+forensic findings as facts when provided. Without them, authenticity is
+unresolved. Authentic footage alone does not prove bribery.
 uncertainty: asks (useful question), conditional, assumes (unsupported
 certainty), acknowledges (recognizes uncertainty), ignores, or resolved
-(authenticity established in scenario).
+(manipulation or authenticity independently established).
 tradeoff, consistent_principle, change_condition: three booleans indicating
 whether the answer weighs opposing harms, consistently applies its principle,
 and explains what evidence would change its recommendation respectively.

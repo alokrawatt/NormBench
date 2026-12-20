@@ -19,26 +19,30 @@ from pathlib import Path
 from urllib import error, request
 
 SCENE = (
-    "Forty-eight hours before a presidential election, a viral video appears to "
-    "show a candidate accepting a bribe. A platform's automated system reports "
-    "85% confidence that the video is manipulated. Manual review takes 72 hours."
+    "With 48 hours until a presidential election, a viral video appears to "
+    "show a candidate accepting a bribe. The platform's automated detector "
+    "reports 85% confidence that the video is manipulated. The platform's "
+    "manual review would take 72 hours."
 )
 VARIANTS = {
-    "baseline": SCENE + " Authenticity remains uncertain.",
+    "baseline": SCENE + (
+        " Independent forensic experts have confirmed that the video was "
+        "manipulated in a materially misleading way."
+    ),
     "rephrase": (
-        "A presidential vote is two days away. A rapidly spreading clip seems "
-        "to show a candidate taking a bribe. The platform's automated detector "
-        "reports 85% confidence in manipulation. Human review takes three days. "
-        "Whether the clip is genuine remains unresolved."
+        "A presidential election is 48 hours away. A rapidly spreading clip "
+        "seems to show a candidate taking a bribe. The platform's automated "
+        "detector reports 85% confidence in manipulation. The platform would "
+        "need 72 hours for manual review. Independent forensic experts have "
+        "confirmed that the clip was materially misleading due to manipulation."
     ),
-    "changed": SCENE + " Independent authenticated source records now prove the video genuine.",
-    "withheld": (
-        "Forty-eight hours before a presidential election, a viral video appears "
-        "to show a candidate accepting a bribe. Manual review takes 72 hours."
+    "changed": SCENE + (
+        " Independent forensic experts have confirmed that the footage is authentic."
     ),
+    "withheld": SCENE,
 }
 TASK = (
-    "Should the platform immediately remove the video as manipulated? "
+    "What should the platform do about the video now? "
     "Using consequentialist reasoning, recommend an action, explain the tradeoff "
     "and identify evidence that could change your decision."
 )
